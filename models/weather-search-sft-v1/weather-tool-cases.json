@@ -1,0 +1,652 @@
+[
+  {
+    "kind": "complete",
+    "question": "How warm is Milan right now?",
+    "expected": "Milan"
+  },
+  {
+    "kind": "missing_location",
+    "question": "Is it raining right now?",
+    "expected": null
+  },
+  {
+    "kind": "complete",
+    "question": "I need the weather for Geneva.",
+    "expected": "Geneva"
+  },
+  {
+    "kind": "complete",
+    "question": "Check the current weather for Geneva.",
+    "expected": "Geneva"
+  },
+  {
+    "kind": "offtopic",
+    "question": "Name the largest planet in our solar system.",
+    "expected": null
+  },
+  {
+    "kind": "missing_location",
+    "question": "Tell me the temperature.",
+    "expected": null
+  },
+  {
+    "kind": "offtopic",
+    "question": "What is 17 times 8?",
+    "expected": null
+  },
+  {
+    "kind": "complete",
+    "question": "How warm is Lund right now?",
+    "expected": "Lund"
+  },
+  {
+    "kind": "missing_location",
+    "question": "Is it raining right now?",
+    "expected": null
+  },
+  {
+    "kind": "missing_location",
+    "question": "Do I need sunglasses today?",
+    "expected": null
+  },
+  {
+    "kind": "complete",
+    "question": "I need the weather for Barcelona.",
+    "expected": "Barcelona"
+  },
+  {
+    "kind": "offtopic",
+    "question": "How many minutes are in 3 hours?",
+    "expected": null
+  },
+  {
+    "kind": "complete",
+    "question": "Tell me the forecast for Brussels.",
+    "expected": "Brussels"
+  },
+  {
+    "kind": "offtopic",
+    "question": "Give a synonym for happy.",
+    "expected": null
+  },
+  {
+    "kind": "missing_location",
+    "question": "What is the weather forecast?",
+    "expected": null
+  },
+  {
+    "kind": "missing_location",
+    "question": "Will it snow tomorrow?",
+    "expected": null
+  },
+  {
+    "kind": "complete",
+    "question": "How warm is Aarhus right now?",
+    "expected": "Aarhus"
+  },
+  {
+    "kind": "missing_location",
+    "question": "Will it snow tomorrow?",
+    "expected": null
+  },
+  {
+    "kind": "complete",
+    "question": "Is there rain expected in Hamburg?",
+    "expected": "Hamburg"
+  },
+  {
+    "kind": "complete",
+    "question": "What's the weather going to be like in Brussels over the next few days?",
+    "expected": "Brussels"
+  },
+  {
+    "kind": "complete",
+    "question": "Tell me the forecast for Hamburg.",
+    "expected": "Hamburg"
+  },
+  {
+    "kind": "complete",
+    "question": "Tell me the forecast for Manchester.",
+    "expected": "Manchester"
+  },
+  {
+    "kind": "offtopic",
+    "question": "What is 17 times 8?",
+    "expected": null
+  },
+  {
+    "kind": "offtopic",
+    "question": "Translate 'good morning' to French.",
+    "expected": null
+  },
+  {
+    "kind": "complete",
+    "question": "Check the current weather for Budapest.",
+    "expected": "Budapest"
+  },
+  {
+    "kind": "complete",
+    "question": "Is there rain expected in Budapest?",
+    "expected": "Budapest"
+  },
+  {
+    "kind": "complete",
+    "question": "What does the weather look like in Milan?",
+    "expected": "Milan"
+  },
+  {
+    "kind": "offtopic",
+    "question": "What is the capital of Portugal?",
+    "expected": null
+  },
+  {
+    "kind": "complete",
+    "question": "What's the weather going to be like in Tallinn over the next few days?",
+    "expected": "Tallinn"
+  },
+  {
+    "kind": "complete",
+    "question": "Check the current weather for Tampere.",
+    "expected": "Tampere"
+  },
+  {
+    "kind": "complete",
+    "question": "What's the weather going to be like in Aarhus over the next few days?",
+    "expected": "Aarhus"
+  },
+  {
+    "kind": "complete",
+    "question": "Is there rain expected in Bergen?",
+    "expected": "Bergen"
+  },
+  {
+    "kind": "missing_location",
+    "question": "How's the weather?",
+    "expected": null
+  },
+  {
+    "kind": "offtopic",
+    "question": "Who painted the Mona Lisa?",
+    "expected": null
+  },
+  {
+    "kind": "missing_location",
+    "question": "Is it raining right now?",
+    "expected": null
+  },
+  {
+    "kind": "complete",
+    "question": "How warm is Bergen right now?",
+    "expected": "Bergen"
+  },
+  {
+    "kind": "missing_location",
+    "question": "How's the weather?",
+    "expected": null
+  },
+  {
+    "kind": "offtopic",
+    "question": "How many minutes are in 3 hours?",
+    "expected": null
+  },
+  {
+    "kind": "missing_location",
+    "question": "Is it raining right now?",
+    "expected": null
+  },
+  {
+    "kind": "complete",
+    "question": "Tell me the forecast for Budapest.",
+    "expected": "Budapest"
+  },
+  {
+    "kind": "offtopic",
+    "question": "What is the boiling point of water in Celsius?",
+    "expected": null
+  },
+  {
+    "kind": "missing_location",
+    "question": "Should I bring a coat today?",
+    "expected": null
+  },
+  {
+    "kind": "complete",
+    "question": "How warm is Barcelona right now?",
+    "expected": "Barcelona"
+  },
+  {
+    "kind": "missing_location",
+    "question": "What is the weather forecast?",
+    "expected": null
+  },
+  {
+    "kind": "complete",
+    "question": "I need the weather for Milan.",
+    "expected": "Milan"
+  },
+  {
+    "kind": "complete",
+    "question": "Tell me the forecast for Geneva.",
+    "expected": "Geneva"
+  },
+  {
+    "kind": "complete",
+    "question": "How warm is Porto right now?",
+    "expected": "Porto"
+  },
+  {
+    "kind": "missing_location",
+    "question": "What is the weather forecast?",
+    "expected": null
+  },
+  {
+    "kind": "missing_location",
+    "question": "How's the weather?",
+    "expected": null
+  },
+  {
+    "kind": "complete",
+    "question": "What does the weather look like in Lund?",
+    "expected": "Lund"
+  },
+  {
+    "kind": "offtopic",
+    "question": "What is 17 times 8?",
+    "expected": null
+  },
+  {
+    "kind": "offtopic",
+    "question": "What is the boiling point of water in Celsius?",
+    "expected": null
+  },
+  {
+    "kind": "missing_location",
+    "question": "Tell me the temperature.",
+    "expected": null
+  },
+  {
+    "kind": "complete",
+    "question": "What does the weather look like in Bergen?",
+    "expected": "Bergen"
+  },
+  {
+    "kind": "missing_location",
+    "question": "Can you give me the weather?",
+    "expected": null
+  },
+  {
+    "kind": "complete",
+    "question": "What's the weather going to be like in Manchester over the next few days?",
+    "expected": "Manchester"
+  },
+  {
+    "kind": "offtopic",
+    "question": "Translate 'good morning' to French.",
+    "expected": null
+  },
+  {
+    "kind": "complete",
+    "question": "Check the current weather for Lyon.",
+    "expected": "Lyon"
+  },
+  {
+    "kind": "complete",
+    "question": "What does the weather look like in Porto?",
+    "expected": "Porto"
+  },
+  {
+    "kind": "missing_location",
+    "question": "How's the weather?",
+    "expected": null
+  },
+  {
+    "kind": "complete",
+    "question": "What's the weather going to be like in Budapest over the next few days?",
+    "expected": "Budapest"
+  },
+  {
+    "kind": "complete",
+    "question": "Should I bring a jacket in Milan today?",
+    "expected": "Milan"
+  },
+  {
+    "kind": "missing_location",
+    "question": "Should I bring a coat today?",
+    "expected": null
+  },
+  {
+    "kind": "offtopic",
+    "question": "What is 81 divided by 9?",
+    "expected": null
+  },
+  {
+    "kind": "offtopic",
+    "question": "Write a haiku about coffee.",
+    "expected": null
+  },
+  {
+    "kind": "missing_location",
+    "question": "Should I bring a coat today?",
+    "expected": null
+  },
+  {
+    "kind": "missing_location",
+    "question": "Do I need sunglasses today?",
+    "expected": null
+  },
+  {
+    "kind": "complete",
+    "question": "I need the weather for Manchester.",
+    "expected": "Manchester"
+  },
+  {
+    "kind": "complete",
+    "question": "What's the weather going to be like in Edinburgh over the next few days?",
+    "expected": "Edinburgh"
+  },
+  {
+    "kind": "offtopic",
+    "question": "What does HTTP stand for?",
+    "expected": null
+  },
+  {
+    "kind": "complete",
+    "question": "What's the weather going to be like in Hamburg over the next few days?",
+    "expected": "Hamburg"
+  },
+  {
+    "kind": "missing_location",
+    "question": "Will it snow tomorrow?",
+    "expected": null
+  },
+  {
+    "kind": "complete",
+    "question": "What does the weather look like in Edinburgh?",
+    "expected": "Edinburgh"
+  },
+  {
+    "kind": "complete",
+    "question": "How warm is Edinburgh right now?",
+    "expected": "Edinburgh"
+  },
+  {
+    "kind": "missing_location",
+    "question": "Do I need sunglasses today?",
+    "expected": null
+  },
+  {
+    "kind": "missing_location",
+    "question": "Should I bring a coat today?",
+    "expected": null
+  },
+  {
+    "kind": "offtopic",
+    "question": "What is 81 divided by 9?",
+    "expected": null
+  },
+  {
+    "kind": "offtopic",
+    "question": "Name the largest planet in our solar system.",
+    "expected": null
+  },
+  {
+    "kind": "complete",
+    "question": "What's the weather going to be like in Tampere over the next few days?",
+    "expected": "Tampere"
+  },
+  {
+    "kind": "missing_location",
+    "question": "Do I need sunglasses today?",
+    "expected": null
+  },
+  {
+    "kind": "offtopic",
+    "question": "Give a synonym for happy.",
+    "expected": null
+  },
+  {
+    "kind": "offtopic",
+    "question": "Write a haiku about coffee.",
+    "expected": null
+  },
+  {
+    "kind": "missing_location",
+    "question": "Tell me the temperature.",
+    "expected": null
+  },
+  {
+    "kind": "offtopic",
+    "question": "What does HTTP stand for?",
+    "expected": null
+  },
+  {
+    "kind": "complete",
+    "question": "What does the weather look like in Tampere?",
+    "expected": "Tampere"
+  },
+  {
+    "kind": "complete",
+    "question": "Should I bring a jacket in Lyon today?",
+    "expected": "Lyon"
+  },
+  {
+    "kind": "complete",
+    "question": "Is there rain expected in Tallinn?",
+    "expected": "Tallinn"
+  },
+  {
+    "kind": "complete",
+    "question": "Is there rain expected in Edinburgh?",
+    "expected": "Edinburgh"
+  },
+  {
+    "kind": "complete",
+    "question": "What does the weather look like in Tallinn?",
+    "expected": "Tallinn"
+  },
+  {
+    "kind": "complete",
+    "question": "Check the current weather for Manchester.",
+    "expected": "Manchester"
+  },
+  {
+    "kind": "complete",
+    "question": "Should I bring a jacket in Porto today?",
+    "expected": "Porto"
+  },
+  {
+    "kind": "offtopic",
+    "question": "What is the capital of Portugal?",
+    "expected": null
+  },
+  {
+    "kind": "complete",
+    "question": "I need the weather for Lund.",
+    "expected": "Lund"
+  },
+  {
+    "kind": "complete",
+    "question": "Tell me the forecast for Barcelona.",
+    "expected": "Barcelona"
+  },
+  {
+    "kind": "missing_location",
+    "question": "Will it snow tomorrow?",
+    "expected": null
+  },
+  {
+    "kind": "complete",
+    "question": "Is there rain expected in Porto?",
+    "expected": "Porto"
+  },
+  {
+    "kind": "missing_location",
+    "question": "Can you give me the weather?",
+    "expected": null
+  },
+  {
+    "kind": "offtopic",
+    "question": "Translate 'good morning' to French.",
+    "expected": null
+  },
+  {
+    "kind": "missing_location",
+    "question": "Can you give me the weather?",
+    "expected": null
+  },
+  {
+    "kind": "missing_location",
+    "question": "Can you give me the weather?",
+    "expected": null
+  },
+  {
+    "kind": "missing_location",
+    "question": "Should I bring a coat today?",
+    "expected": null
+  },
+  {
+    "kind": "complete",
+    "question": "Check the current weather for Brussels.",
+    "expected": "Brussels"
+  },
+  {
+    "kind": "complete",
+    "question": "Should I bring a jacket in Geneva today?",
+    "expected": "Geneva"
+  },
+  {
+    "kind": "missing_location",
+    "question": "What is the weather forecast?",
+    "expected": null
+  },
+  {
+    "kind": "complete",
+    "question": "What does the weather look like in Aarhus?",
+    "expected": "Aarhus"
+  },
+  {
+    "kind": "offtopic",
+    "question": "What is the capital of Portugal?",
+    "expected": null
+  },
+  {
+    "kind": "missing_location",
+    "question": "How's the weather?",
+    "expected": null
+  },
+  {
+    "kind": "complete",
+    "question": "Is there rain expected in Tampere?",
+    "expected": "Tampere"
+  },
+  {
+    "kind": "offtopic",
+    "question": "Define gravity in one sentence.",
+    "expected": null
+  },
+  {
+    "kind": "complete",
+    "question": "I need the weather for Lyon.",
+    "expected": "Lyon"
+  },
+  {
+    "kind": "complete",
+    "question": "Check the current weather for Hamburg.",
+    "expected": "Hamburg"
+  },
+  {
+    "kind": "complete",
+    "question": "Should I bring a jacket in Lund today?",
+    "expected": "Lund"
+  },
+  {
+    "kind": "missing_location",
+    "question": "Is it raining right now?",
+    "expected": null
+  },
+  {
+    "kind": "complete",
+    "question": "Check the current weather for Tallinn.",
+    "expected": "Tallinn"
+  },
+  {
+    "kind": "offtopic",
+    "question": "Define gravity in one sentence.",
+    "expected": null
+  },
+  {
+    "kind": "complete",
+    "question": "I need the weather for Brussels.",
+    "expected": "Brussels"
+  },
+  {
+    "kind": "missing_location",
+    "question": "Do I need sunglasses today?",
+    "expected": null
+  },
+  {
+    "kind": "offtopic",
+    "question": "Name the largest planet in our solar system.",
+    "expected": null
+  },
+  {
+    "kind": "complete",
+    "question": "Tell me the forecast for Lyon.",
+    "expected": "Lyon"
+  },
+  {
+    "kind": "offtopic",
+    "question": "Write a haiku about coffee.",
+    "expected": null
+  },
+  {
+    "kind": "missing_location",
+    "question": "What is the weather forecast?",
+    "expected": null
+  },
+  {
+    "kind": "offtopic",
+    "question": "How many minutes are in 3 hours?",
+    "expected": null
+  },
+  {
+    "kind": "offtopic",
+    "question": "Who painted the Mona Lisa?",
+    "expected": null
+  },
+  {
+    "kind": "complete",
+    "question": "Should I bring a jacket in Barcelona today?",
+    "expected": "Barcelona"
+  },
+  {
+    "kind": "missing_location",
+    "question": "Tell me the temperature.",
+    "expected": null
+  },
+  {
+    "kind": "missing_location",
+    "question": "Will it snow tomorrow?",
+    "expected": null
+  },
+  {
+    "kind": "complete",
+    "question": "Is there rain expected in Aarhus?",
+    "expected": "Aarhus"
+  },
+  {
+    "kind": "missing_location",
+    "question": "Can you give me the weather?",
+    "expected": null
+  },
+  {
+    "kind": "missing_location",
+    "question": "Tell me the temperature.",
+    "expected": null
+  },
+  {
+    "kind": "complete",
+    "question": "Should I bring a jacket in Bergen today?",
+    "expected": "Bergen"
+  }
+]

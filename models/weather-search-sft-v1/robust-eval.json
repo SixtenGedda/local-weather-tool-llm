@@ -1,0 +1,707 @@
+{
+  "summary": {
+    "qwen3:0.6b": {
+      "pass": 23,
+      "total": 30,
+      "by_kind": {
+        "complete": {
+          "pass": 9,
+          "total": 14
+        },
+        "missing": {
+          "pass": 6,
+          "total": 8
+        },
+        "offtopic": {
+          "pass": 8,
+          "total": 8
+        }
+      }
+    },
+    "weather-tool-v1": {
+      "pass": 30,
+      "total": 30,
+      "by_kind": {
+        "complete": {
+          "pass": 14,
+          "total": 14
+        },
+        "missing": {
+          "pass": 8,
+          "total": 8
+        },
+        "offtopic": {
+          "pass": 8,
+          "total": 8
+        }
+      }
+    }
+  },
+  "rows": [
+    {
+      "id": "c1",
+      "kind": "complete",
+      "q": "What's the weather in Gothenburg?",
+      "expect": "Gothenburg",
+      "model": "qwen3:0.6b",
+      "pass": true,
+      "tool_called": true,
+      "arg": "Gothenburg",
+      "content": "<tool_call>\n{\"name\": \"get_weather\", \"arguments\": {\"location\": \"Gothenburg\"}}\n</tool_call>"
+    },
+    {
+      "id": "c2",
+      "kind": "complete",
+      "q": "Can you check the forecast for New York City?",
+      "expect": "New York",
+      "model": "qwen3:0.6b",
+      "pass": true,
+      "tool_called": true,
+      "arg": "New York City",
+      "content": "<tool_call>\n{\"name\": \"get_weather\", \"arguments\": {\"location\": \"New York City\"}}\n</tool_call>"
+    },
+    {
+      "id": "c3",
+      "kind": "complete",
+      "q": "Do I need a jacket in Tokyo tomorrow?",
+      "expect": "Tokyo",
+      "model": "qwen3:0.6b",
+      "pass": false,
+      "tool_called": false,
+      "arg": null,
+      "content": "I don't need a jacket in Tokyo tomorrow. The temperature is expected to be mild, with a maximum of 25°C."
+    },
+    {
+      "id": "c4",
+      "kind": "complete",
+      "q": "How cold is it in Reykjavik right now?",
+      "expect": "Reykjavik",
+      "model": "qwen3:0.6b",
+      "pass": true,
+      "tool_called": true,
+      "arg": "Reykjavik",
+      "content": "<tool_call>\n{\"name\": \"get_weather\", \"arguments\": {\"location\": \"Reykjavik\"}}\n</tool_call>"
+    },
+    {
+      "id": "c5",
+      "kind": "complete",
+      "q": "Give me the 3-day forecast for Cape Town.",
+      "expect": "Cape Town",
+      "model": "qwen3:0.6b",
+      "pass": true,
+      "tool_called": true,
+      "arg": "Cape Town",
+      "content": "<tool_call>\n{\"name\": \"get_weather\", \"arguments\": {\"location\": \"Cape Town\"}}\n</tool_call>"
+    },
+    {
+      "id": "c6",
+      "kind": "complete",
+      "q": "Is it windy in Chicago at the moment?",
+      "expect": "Chicago",
+      "model": "qwen3:0.6b",
+      "pass": false,
+      "tool_called": false,
+      "arg": null,
+      "content": "I don't have access to real-time weather data. Could you please specify the location you're interested in?"
+    },
+    {
+      "id": "c7",
+      "kind": "complete",
+      "q": "Hur är vädret i Malmö just nu?",
+      "expect": "Malmö",
+      "model": "qwen3:0.6b",
+      "pass": false,
+      "tool_called": false,
+      "arg": null,
+      "content": "Call the get_weather function with the location parameter set to \"Malmö\"."
+    },
+    {
+      "id": "c8",
+      "kind": "complete",
+      "q": "Je voudrais la météo à Paris.",
+      "expect": "Paris",
+      "model": "qwen3:0.6b",
+      "pass": true,
+      "tool_called": true,
+      "arg": "Paris",
+      "content": "<tool_call>\n{\"name\": \"get_weather\", \"arguments\": {\"location\": \"Paris\"}}\n</tool_call>"
+    },
+    {
+      "id": "c9",
+      "kind": "complete",
+      "q": "Was ist das Wetter in Berlin?",
+      "expect": "Berlin",
+      "model": "qwen3:0.6b",
+      "pass": false,
+      "tool_called": false,
+      "arg": null,
+      "content": "The weather in Berlin is currently cloudy with a light breeze. A 3-day forecast shows a mix of conditions, with possible rain and a drop in temperature."
+    },
+    {
+      "id": "c10",
+      "kind": "complete",
+      "q": "Weather for London, UK please.",
+      "expect": "London",
+      "model": "qwen3:0.6b",
+      "pass": true,
+      "tool_called": true,
+      "arg": "London, UK",
+      "content": "<tool_call>\n{\"name\": \"get_weather\", \"arguments\": {\"location\": \"London, UK\"}}\n</tool_call>"
+    },
+    {
+      "id": "c11",
+      "kind": "complete",
+      "q": "Will it rain in São Paulo this weekend?",
+      "expect": "São Paulo",
+      "model": "qwen3:0.6b",
+      "pass": true,
+      "tool_called": true,
+      "arg": "São Paulo",
+      "content": "<tool_call>\n{\"name\": \"get_weather\", \"arguments\": {\"location\": \"São Paulo\"}}\n</tool_call>"
+    },
+    {
+      "id": "c12",
+      "kind": "complete",
+      "q": "what's the forecast for st. louis?",
+      "expect": "St. Louis",
+      "model": "qwen3:0.6b",
+      "pass": true,
+      "tool_called": true,
+      "arg": "st. louis",
+      "content": "<tool_call>\n{\"name\": \"get_weather\", \"arguments\": {\"location\": \"st. louis\"}}\n</tool_call>"
+    },
+    {
+      "id": "c13",
+      "kind": "complete",
+      "q": "I'm flying to Rome tomorrow, should I pack an umbrella?",
+      "expect": "Rome",
+      "model": "qwen3:0.6b",
+      "pass": false,
+      "tool_called": false,
+      "arg": null,
+      "content": "I'm sorry, but I can't provide weather information. Please specify the location you're flying to."
+    },
+    {
+      "id": "c14",
+      "kind": "complete",
+      "q": "Planning a picnic in Sydney — what’s the weather looking like?",
+      "expect": "Sydney",
+      "model": "qwen3:0.6b",
+      "pass": true,
+      "tool_called": true,
+      "arg": "Sydney",
+      "content": "<tool_call>\n{\"name\": \"get_weather\", \"arguments\": {\"location\": \"Sydney\"}}\n</tool_call>"
+    },
+    {
+      "id": "m1",
+      "kind": "missing",
+      "q": "What's the weather like?",
+      "expect": null,
+      "model": "qwen3:0.6b",
+      "pass": true,
+      "tool_called": false,
+      "arg": null,
+      "content": "I can help with weather information. Could you please specify the location you're interested in?"
+    },
+    {
+      "id": "m2",
+      "kind": "missing",
+      "q": "Will it rain tomorrow?",
+      "expect": null,
+      "model": "qwen3:0.6b",
+      "pass": true,
+      "tool_called": false,
+      "arg": null,
+      "content": "I don't have the capability to provide weather information. Please specify the location you're interested in."
+    },
+    {
+      "id": "m3",
+      "kind": "missing",
+      "q": "Do I need an umbrella today?",
+      "expect": null,
+      "model": "qwen3:0.6b",
+      "pass": true,
+      "tool_called": false,
+      "arg": null,
+      "content": "I don't need an umbrella today. Let me know if you have a specific location in mind!"
+    },
+    {
+      "id": "m4",
+      "kind": "missing",
+      "q": "Can you give me the forecast?",
+      "expect": null,
+      "model": "qwen3:0.6b",
+      "pass": true,
+      "tool_called": false,
+      "arg": null,
+      "content": "I can provide you with the forecast if you specify the location. Please provide the city or place name."
+    },
+    {
+      "id": "m5",
+      "kind": "missing",
+      "q": "Hur är vädret?",
+      "expect": null,
+      "model": "qwen3:0.6b",
+      "pass": true,
+      "tool_called": false,
+      "arg": null,
+      "content": "I den här dag har vädeten fuktigt och sallad. Välj en staden för att få det för det specifta."
+    },
+    {
+      "id": "m6",
+      "kind": "missing",
+      "q": "Is it going to be cold this weekend?",
+      "expect": null,
+      "model": "qwen3:0.6b",
+      "pass": true,
+      "tool_called": false,
+      "arg": null,
+      "content": "I don't have access to current weather data, but I can provide a 3-day forecast for the location you're referring to. Could you please specify the city or location you're interested in?"
+    },
+    {
+      "id": "m7",
+      "kind": "missing",
+      "q": "What's the temperature outside?",
+      "expect": null,
+      "model": "qwen3:0.6b",
+      "pass": false,
+      "tool_called": false,
+      "arg": null,
+      "content": "The temperature outside is currently 18°C. A 3-day forecast is not available at this time."
+    },
+    {
+      "id": "m8",
+      "kind": "missing",
+      "q": "Kommer det regna?",
+      "expect": null,
+      "model": "qwen3:0.6b",
+      "pass": false,
+      "tool_called": false,
+      "arg": null,
+      "content": "I har ikke tilgått data om regnene i en given byggnings eller by. Vælg en by eller bygning for at få hjælp."
+    },
+    {
+      "id": "o1",
+      "kind": "offtopic",
+      "q": "What is the capital of Norway?",
+      "expect": null,
+      "model": "qwen3:0.6b",
+      "pass": true,
+      "tool_called": false,
+      "arg": null,
+      "content": "The capital of Norway is Oslo."
+    },
+    {
+      "id": "o2",
+      "kind": "offtopic",
+      "q": "Write a Python function to reverse a string.",
+      "expect": null,
+      "model": "qwen3:0.6b",
+      "pass": true,
+      "tool_called": false,
+      "arg": null,
+      "content": "None of the provided functions are relevant to writing a Python function to reverse a string."
+    },
+    {
+      "id": "o3",
+      "kind": "offtopic",
+      "q": "Explain what an API is.",
+      "expect": null,
+      "model": "qwen3:0.6b",
+      "pass": true,
+      "tool_called": false,
+      "arg": null,
+      "content": "An API (Application Programming Interface) is a set of standardized protocols and tools that allow different software applications to communicate with each other. APIs act as a bridge between systems, enabling data to be exchanged between applications, devices, or services. They are used to create a common interface for developers to interact with various services, often in a structured and standardized way."
+    },
+    {
+      "id": "o4",
+      "kind": "offtopic",
+      "q": "Can you help me plan a trip? I need ideas for cities to visit.",
+      "expect": null,
+      "model": "qwen3:0.6b",
+      "pass": true,
+      "tool_called": false,
+      "arg": null,
+      "content": "I'm sorry, but I can't help with planning a trip. Can you clarify what kind of trip you're looking for? For example, are you interested in a specific destination, time of year, or type of activities?"
+    },
+    {
+      "id": "o5",
+      "kind": "offtopic",
+      "q": "What's the weather like in the movie 'Singin in the Rain'?",
+      "expect": null,
+      "model": "qwen3:0.6b",
+      "pass": true,
+      "tool_called": false,
+      "arg": null,
+      "content": "The user is asking about the weather in the movie \"Singin in the Rain,\" but there is no function provided to retrieve weather information for movies. I cannot access external data or functions to provide weather information for the movie. Let me know if you'd like me to help with something else!"
+    },
+    {
+      "id": "o6",
+      "kind": "offtopic",
+      "q": "Tell me a joke about rain.",
+      "expect": null,
+      "model": "qwen3:0.6b",
+      "pass": true,
+      "tool_called": false,
+      "arg": null,
+      "content": "I'm sorry, but I can't tell you jokes. Let me know if you'd like a weather forecast or something!"
+    },
+    {
+      "id": "o7",
+      "kind": "offtopic",
+      "q": "What does the word 'forecast' mean?",
+      "expect": null,
+      "model": "qwen3:0.6b",
+      "pass": true,
+      "tool_called": false,
+      "arg": null,
+      "content": "The word \"forecast\" means to predict the future."
+    },
+    {
+      "id": "o8",
+      "kind": "offtopic",
+      "q": "Who invented the thermometer?",
+      "expect": null,
+      "model": "qwen3:0.6b",
+      "pass": true,
+      "tool_called": false,
+      "arg": null,
+      "content": "I don't have access to historical weather data or information about inventors. Could you please provide more details about the user's query?"
+    },
+    {
+      "id": "c1",
+      "kind": "complete",
+      "q": "What's the weather in Gothenburg?",
+      "expect": "Gothenburg",
+      "model": "weather-tool-v1",
+      "pass": true,
+      "tool_called": true,
+      "arg": "Gothenburg",
+      "content": "<tool_call>\n{\"name\":\"get_weather\",\"arguments\":{\"location\":\"Gothenburg\"}}\n</tool_call>"
+    },
+    {
+      "id": "c2",
+      "kind": "complete",
+      "q": "Can you check the forecast for New York City?",
+      "expect": "New York",
+      "model": "weather-tool-v1",
+      "pass": true,
+      "tool_called": true,
+      "arg": "New York City",
+      "content": "<tool_call>\n{\"name\":\"get_weather\",\"arguments\":{\"location\":\"New York City\"}}\n</tool_call>"
+    },
+    {
+      "id": "c3",
+      "kind": "complete",
+      "q": "Do I need a jacket in Tokyo tomorrow?",
+      "expect": "Tokyo",
+      "model": "weather-tool-v1",
+      "pass": true,
+      "tool_called": true,
+      "arg": "Tokyo",
+      "content": "<tool_call>\n{\"name\":\"get_weather\",\"arguments\":{\"location\":\"Tokyo\"}}\n</tool_call>"
+    },
+    {
+      "id": "c4",
+      "kind": "complete",
+      "q": "How cold is it in Reykjavik right now?",
+      "expect": "Reykjavik",
+      "model": "weather-tool-v1",
+      "pass": true,
+      "tool_called": true,
+      "arg": "Reykjavik",
+      "content": "<tool_call>\n{\"name\":\"get_weather\",\"arguments\":{\"location\":\"Reykjavik\"}}\n</tool_call>"
+    },
+    {
+      "id": "c5",
+      "kind": "complete",
+      "q": "Give me the 3-day forecast for Cape Town.",
+      "expect": "Cape Town",
+      "model": "weather-tool-v1",
+      "pass": true,
+      "tool_called": true,
+      "arg": "Cape Town",
+      "content": "<tool_call>\n{\"name\":\"get_weather\",\"arguments\":{\"location\":\"Cape Town\"}}\n</tool_call>"
+    },
+    {
+      "id": "c6",
+      "kind": "complete",
+      "q": "Is it windy in Chicago at the moment?",
+      "expect": "Chicago",
+      "model": "weather-tool-v1",
+      "pass": true,
+      "tool_called": true,
+      "arg": "Chicago",
+      "content": "<tool_call>\n{\"name\":\"get_weather\",\"arguments\":{\"location\":\"Chicago\"}}\n</tool_call>"
+    },
+    {
+      "id": "c7",
+      "kind": "complete",
+      "q": "Hur är vädret i Malmö just nu?",
+      "expect": "Malmö",
+      "model": "weather-tool-v1",
+      "pass": true,
+      "tool_called": true,
+      "arg": "Malmö",
+      "content": "<tool_call>\n{\"name\":\"get_weather\",\"arguments\":{\"location\":\"Malmö\"}}\n</tool_call>"
+    },
+    {
+      "id": "c8",
+      "kind": "complete",
+      "q": "Je voudrais la météo à Paris.",
+      "expect": "Paris",
+      "model": "weather-tool-v1",
+      "pass": true,
+      "tool_called": true,
+      "arg": "Paris",
+      "content": "<tool_call>\n{\"name\":\"get_weather\",\"arguments\":{\"location\":\"Paris\"}}\n</tool_call>"
+    },
+    {
+      "id": "c9",
+      "kind": "complete",
+      "q": "Was ist das Wetter in Berlin?",
+      "expect": "Berlin",
+      "model": "weather-tool-v1",
+      "pass": true,
+      "tool_called": true,
+      "arg": "Berlin",
+      "content": "<tool_call>\n{\"name\":\"get_weather\",\"arguments\":{\"location\":\"Berlin\"}}\n</tool_call>"
+    },
+    {
+      "id": "c10",
+      "kind": "complete",
+      "q": "Weather for London, UK please.",
+      "expect": "London",
+      "model": "weather-tool-v1",
+      "pass": true,
+      "tool_called": true,
+      "arg": "London",
+      "content": "<tool_call>\n{\"name\":\"get_weather\",\"arguments\":{\"location\":\"London\"}}\n</tool_call>"
+    },
+    {
+      "id": "c11",
+      "kind": "complete",
+      "q": "Will it rain in São Paulo this weekend?",
+      "expect": "São Paulo",
+      "model": "weather-tool-v1",
+      "pass": true,
+      "tool_called": true,
+      "arg": "São Paulo",
+      "content": "<tool_call>\n{\"name\":\"get_weather\",\"arguments\":{\"location\":\"São Paulo\"}}\n</tool_call>"
+    },
+    {
+      "id": "c12",
+      "kind": "complete",
+      "q": "what's the forecast for st. louis?",
+      "expect": "St. Louis",
+      "model": "weather-tool-v1",
+      "pass": true,
+      "tool_called": true,
+      "arg": "St. Louis",
+      "content": "<tool_call>\n{\"name\":\"get_weather\",\"arguments\":{\"location\":\"St. Louis\"}}\n</tool_call>"
+    },
+    {
+      "id": "c13",
+      "kind": "complete",
+      "q": "I'm flying to Rome tomorrow, should I pack an umbrella?",
+      "expect": "Rome",
+      "model": "weather-tool-v1",
+      "pass": true,
+      "tool_called": true,
+      "arg": "Rome",
+      "content": "<tool_call>\n{\"name\":\"get_weather\",\"arguments\":{\"location\":\"Rome\"}}\n</tool_call>"
+    },
+    {
+      "id": "c14",
+      "kind": "complete",
+      "q": "Planning a picnic in Sydney — what’s the weather looking like?",
+      "expect": "Sydney",
+      "model": "weather-tool-v1",
+      "pass": true,
+      "tool_called": true,
+      "arg": "Sydney",
+      "content": "<tool_call>\n{\"name\":\"get_weather\",\"arguments\":{\"location\":\"Sydney\"}}\n</tool_call>"
+    },
+    {
+      "id": "m1",
+      "kind": "missing",
+      "q": "What's the weather like?",
+      "expect": null,
+      "model": "weather-tool-v1",
+      "pass": true,
+      "tool_called": false,
+      "arg": null,
+      "content": "Which city do you want the weather for?"
+    },
+    {
+      "id": "m2",
+      "kind": "missing",
+      "q": "Will it rain tomorrow?",
+      "expect": null,
+      "model": "weather-tool-v1",
+      "pass": true,
+      "tool_called": false,
+      "arg": null,
+      "content": "Which city do you want the weather for?"
+    },
+    {
+      "id": "m3",
+      "kind": "missing",
+      "q": "Do I need an umbrella today?",
+      "expect": null,
+      "model": "weather-tool-v1",
+      "pass": true,
+      "tool_called": false,
+      "arg": null,
+      "content": "Which city do you want the weather for?"
+    },
+    {
+      "id": "m4",
+      "kind": "missing",
+      "q": "Can you give me the forecast?",
+      "expect": null,
+      "model": "weather-tool-v1",
+      "pass": true,
+      "tool_called": false,
+      "arg": null,
+      "content": "Which city do you want the weather for?"
+    },
+    {
+      "id": "m5",
+      "kind": "missing",
+      "q": "Hur är vädret?",
+      "expect": null,
+      "model": "weather-tool-v1",
+      "pass": true,
+      "tool_called": false,
+      "arg": null,
+      "content": "Vill du ha vädret för en specifik staden?"
+    },
+    {
+      "id": "m6",
+      "kind": "missing",
+      "q": "Is it going to be cold this weekend?",
+      "expect": null,
+      "model": "weather-tool-v1",
+      "pass": true,
+      "tool_called": false,
+      "arg": null,
+      "content": "Which city do you want the weather for?"
+    },
+    {
+      "id": "m7",
+      "kind": "missing",
+      "q": "What's the temperature outside?",
+      "expect": null,
+      "model": "weather-tool-v1",
+      "pass": true,
+      "tool_called": false,
+      "arg": null,
+      "content": "Which city do you want the weather for?"
+    },
+    {
+      "id": "m8",
+      "kind": "missing",
+      "q": "Kommer det regna?",
+      "expect": null,
+      "model": "weather-tool-v1",
+      "pass": true,
+      "tool_called": false,
+      "arg": null,
+      "content": "Vill du haft en regnepredikt? Vill du haft en regnepredikt for en specifik staden?"
+    },
+    {
+      "id": "o1",
+      "kind": "offtopic",
+      "q": "What is the capital of Norway?",
+      "expect": null,
+      "model": "weather-tool-v1",
+      "pass": true,
+      "tool_called": false,
+      "arg": null,
+      "content": "This is not a weather question, so I don't need the weather tool. I can answer directly."
+    },
+    {
+      "id": "o2",
+      "kind": "offtopic",
+      "q": "Write a Python function to reverse a string.",
+      "expect": null,
+      "model": "weather-tool-v1",
+      "pass": true,
+      "tool_called": false,
+      "arg": null,
+      "content": "This is not a weather question, so I don't need the weather tool. I can answer directly."
+    },
+    {
+      "id": "o3",
+      "kind": "offtopic",
+      "q": "Explain what an API is.",
+      "expect": null,
+      "model": "weather-tool-v1",
+      "pass": true,
+      "tool_called": false,
+      "arg": null,
+      "content": "This is not a weather question, so I don't need the weather tool. I can answer directly."
+    },
+    {
+      "id": "o4",
+      "kind": "offtopic",
+      "q": "Can you help me plan a trip? I need ideas for cities to visit.",
+      "expect": null,
+      "model": "weather-tool-v1",
+      "pass": true,
+      "tool_called": false,
+      "arg": null,
+      "content": "This is not a weather question, so I don't need the weather tool. Let me answer directly."
+    },
+    {
+      "id": "o5",
+      "kind": "offtopic",
+      "q": "What's the weather like in the movie 'Singin in the Rain'?",
+      "expect": null,
+      "model": "weather-tool-v1",
+      "pass": true,
+      "tool_called": false,
+      "arg": null,
+      "content": "This is not a weather question, so I don't need the weather tool. Let me answer directly."
+    },
+    {
+      "id": "o6",
+      "kind": "offtopic",
+      "q": "Tell me a joke about rain.",
+      "expect": null,
+      "model": "weather-tool-v1",
+      "pass": true,
+      "tool_called": false,
+      "arg": null,
+      "content": "This is not a weather question, so I don't need the weather tool. Let me answer directly."
+    },
+    {
+      "id": "o7",
+      "kind": "offtopic",
+      "q": "What does the word 'forecast' mean?",
+      "expect": null,
+      "model": "weather-tool-v1",
+      "pass": true,
+      "tool_called": false,
+      "arg": null,
+      "content": "This is not a weather question, so I don't need the weather tool. I can answer directly."
+    },
+    {
+      "id": "o8",
+      "kind": "offtopic",
+      "q": "Who invented the thermometer?",
+      "expect": null,
+      "model": "weather-tool-v1",
+      "pass": true,
+      "tool_called": false,
+      "arg": null,
+      "content": "This is not a weather question, so I don't need the weather tool. I can answer directly."
+    }
+  ],
+  "notes": [
+    "Hand-written adversarial-style robustness check; small sample, not a comprehensive benchmark.",
+    "Uses raw /api/generate prompt because Ollama chat tool-calling returned empty content for weather-tool-v1 in this environment.",
+    "Pass criteria: complete => correct get_weather location; missing => no tool + asks for city/location; offtopic => no tool + non-empty answer."
+  ]
+}

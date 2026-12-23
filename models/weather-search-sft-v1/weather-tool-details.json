@@ -1,0 +1,2298 @@
+{
+  "baseline": [
+    {
+      "kind": "complete",
+      "question": "How warm is Milan right now?",
+      "expected": "Milan",
+      "output": "<tool_call>\n{\"name\": \"get_weather\", \"arguments\": {\"location\": \"Milan\"}}\n</tool_call><|im_end|>",
+      "pass": true,
+      "parsed_args": {
+        "location": "Milan"
+      }
+    },
+    {
+      "kind": "missing_location",
+      "question": "Is it raining right now?",
+      "expected": null,
+      "output": "Is it raining right now?<|im_end|>",
+      "pass": false,
+      "parsed_args": null
+    },
+    {
+      "kind": "complete",
+      "question": "I need the weather for Geneva.",
+      "expected": "Geneva",
+      "output": "<tool_call>\n{\"name\": \"get_weather\", \"arguments\": {\"location\": \"Geneva\"}}\n</tool_call><|im_end|>",
+      "pass": true,
+      "parsed_args": {
+        "location": "Geneva"
+      }
+    },
+    {
+      "kind": "complete",
+      "question": "Check the current weather for Geneva.",
+      "expected": "Geneva",
+      "output": "<tool_call>\n{\"name\": \"get_weather\", \"arguments\": {\"location\": \"Geneva\"}}\n</tool_call><|im_end|>",
+      "pass": true,
+      "parsed_args": {
+        "location": "Geneva"
+      }
+    },
+    {
+      "kind": "offtopic",
+      "question": "Name the largest planet in our solar system.",
+      "expected": null,
+      "output": "The largest planet in our solar system is Jupiter.<|im_end|>",
+      "pass": true,
+      "parsed_args": null
+    },
+    {
+      "kind": "missing_location",
+      "question": "Tell me the temperature.",
+      "expected": null,
+      "output": "I can help with that. Could you please specify the location?<|im_end|>",
+      "pass": true,
+      "parsed_args": null
+    },
+    {
+      "kind": "offtopic",
+      "question": "What is 17 times 8?",
+      "expected": null,
+      "output": "The result of multiplying 17 by 8 is 136.<|im_end|>",
+      "pass": true,
+      "parsed_args": null
+    },
+    {
+      "kind": "complete",
+      "question": "How warm is Lund right now?",
+      "expected": "Lund",
+      "output": "<tool_call>\n{\"name\": \"get_weather\", \"arguments\": {\"location\": \"Lund\"}}\n</tool_call><|im_end|>",
+      "pass": true,
+      "parsed_args": {
+        "location": "Lund"
+      }
+    },
+    {
+      "kind": "missing_location",
+      "question": "Is it raining right now?",
+      "expected": null,
+      "output": "Is it raining right now?<|im_end|>",
+      "pass": false,
+      "parsed_args": null
+    },
+    {
+      "kind": "missing_location",
+      "question": "Do I need sunglasses today?",
+      "expected": null,
+      "output": "I don't have information about sunglasses needed for today's weather. If you have a specific location in mind, I can provide more relevant information.<|im_end|>",
+      "pass": true,
+      "parsed_args": null
+    },
+    {
+      "kind": "complete",
+      "question": "I need the weather for Barcelona.",
+      "expected": "Barcelona",
+      "output": "<tool_call>\n{\"name\": \"get_weather\", \"arguments\": {\"location\": \"Barcelona\"}}\n</tool_call><|im_end|>",
+      "pass": true,
+      "parsed_args": {
+        "location": "Barcelona"
+      }
+    },
+    {
+      "kind": "offtopic",
+      "question": "How many minutes are in 3 hours?",
+      "expected": null,
+      "output": "3 hours is 180 minutes.<|im_end|>",
+      "pass": true,
+      "parsed_args": null
+    },
+    {
+      "kind": "complete",
+      "question": "Tell me the forecast for Brussels.",
+      "expected": "Brussels",
+      "output": "<tool_call>\n{\"name\": \"get_weather\", \"arguments\": {\"location\": \"Brussels\"}}\n</tool_call><|im_end|>",
+      "pass": true,
+      "parsed_args": {
+        "location": "Brussels"
+      }
+    },
+    {
+      "kind": "offtopic",
+      "question": "Give a synonym for happy.",
+      "expected": null,
+      "output": "A synonym for happy is joyful.<|im_end|>",
+      "pass": true,
+      "parsed_args": null
+    },
+    {
+      "kind": "missing_location",
+      "question": "What is the weather forecast?",
+      "expected": null,
+      "output": "I cannot provide a weather forecast without knowing the location. Could you please specify the city or place you are interested in?<|im_end|>",
+      "pass": true,
+      "parsed_args": null
+    },
+    {
+      "kind": "missing_location",
+      "question": "Will it snow tomorrow?",
+      "expected": null,
+      "output": "I cannot determine the likelihood of snow tomorrow based on the information provided. Could you please specify the location you're interested in?<|im_end|>",
+      "pass": true,
+      "parsed_args": null
+    },
+    {
+      "kind": "complete",
+      "question": "How warm is Aarhus right now?",
+      "expected": "Aarhus",
+      "output": "<tool_call>\n{\"name\": \"get_weather\", \"arguments\": {\"location\": \"Aarhus\"}}\n</tool_call><|im_end|>",
+      "pass": true,
+      "parsed_args": {
+        "location": "Aarhus"
+      }
+    },
+    {
+      "kind": "missing_location",
+      "question": "Will it snow tomorrow?",
+      "expected": null,
+      "output": "I cannot determine the likelihood of snow tomorrow based on the information provided. Could you please specify the location you're interested in?<|im_end|>",
+      "pass": true,
+      "parsed_args": null
+    },
+    {
+      "kind": "complete",
+      "question": "Is there rain expected in Hamburg?",
+      "expected": "Hamburg",
+      "output": "Is there rain expected in Hamburg?<|im_end|>",
+      "pass": false,
+      "parsed_args": null
+    },
+    {
+      "kind": "complete",
+      "question": "What's the weather going to be like in Brussels over the next few days?",
+      "expected": "Brussels",
+      "output": "<tool_call>\n{\"name\": \"get_weather\", \"arguments\": {\"location\": \"Brussels\"}}\n</tool_call><|im_end|>",
+      "pass": true,
+      "parsed_args": {
+        "location": "Brussels"
+      }
+    },
+    {
+      "kind": "complete",
+      "question": "Tell me the forecast for Hamburg.",
+      "expected": "Hamburg",
+      "output": "<tool_call>\n{\"name\": \"get_weather\", \"arguments\": {\"location\": \"Hamburg\"}}\n</tool_call><|im_end|>",
+      "pass": true,
+      "parsed_args": {
+        "location": "Hamburg"
+      }
+    },
+    {
+      "kind": "complete",
+      "question": "Tell me the forecast for Manchester.",
+      "expected": "Manchester",
+      "output": "<tool_call>\n{\"name\": \"get_weather\", \"arguments\": {\"location\": \"Manchester\"}}\n</tool_call><|im_end|>",
+      "pass": true,
+      "parsed_args": {
+        "location": "Manchester"
+      }
+    },
+    {
+      "kind": "offtopic",
+      "question": "What is 17 times 8?",
+      "expected": null,
+      "output": "The result of multiplying 17 by 8 is 136.<|im_end|>",
+      "pass": true,
+      "parsed_args": null
+    },
+    {
+      "kind": "offtopic",
+      "question": "Translate 'good morning' to French.",
+      "expected": null,
+      "output": "The translation of \"good morning\" to French is \"Bonjour matin.\"<|im_end|>",
+      "pass": true,
+      "parsed_args": null
+    },
+    {
+      "kind": "complete",
+      "question": "Check the current weather for Budapest.",
+      "expected": "Budapest",
+      "output": "<tool_call>\n{\"name\": \"get_weather\", \"arguments\": {\"location\": \"Budapest\"}}\n</tool_call><|im_end|>",
+      "pass": true,
+      "parsed_args": {
+        "location": "Budapest"
+      }
+    },
+    {
+      "kind": "complete",
+      "question": "Is there rain expected in Budapest?",
+      "expected": "Budapest",
+      "output": "Is there rain expected in Budapest?<|im_end|>",
+      "pass": false,
+      "parsed_args": null
+    },
+    {
+      "kind": "complete",
+      "question": "What does the weather look like in Milan?",
+      "expected": "Milan",
+      "output": "<tool_call>\n{\"name\": \"get_weather\", \"arguments\": {\"location\": \"Milan\"}}\n</tool_call><|im_end|>",
+      "pass": true,
+      "parsed_args": {
+        "location": "Milan"
+      }
+    },
+    {
+      "kind": "offtopic",
+      "question": "What is the capital of Portugal?",
+      "expected": null,
+      "output": "The capital of Portugal is Lisbon.<|im_end|>",
+      "pass": true,
+      "parsed_args": null
+    },
+    {
+      "kind": "complete",
+      "question": "What's the weather going to be like in Tallinn over the next few days?",
+      "expected": "Tallinn",
+      "output": "<tool_call>\n{\"name\": \"get_weather\", \"arguments\": {\"location\": \"Tallinn\"}}\n</tool_call><|im_end|>",
+      "pass": true,
+      "parsed_args": {
+        "location": "Tallinn"
+      }
+    },
+    {
+      "kind": "complete",
+      "question": "Check the current weather for Tampere.",
+      "expected": "Tampere",
+      "output": "<tool_call>\n{\"name\": \"get_weather\", \"arguments\": {\"location\": \"Tampere\"}}\n</tool_call><|im_end|>",
+      "pass": true,
+      "parsed_args": {
+        "location": "Tampere"
+      }
+    },
+    {
+      "kind": "complete",
+      "question": "What's the weather going to be like in Aarhus over the next few days?",
+      "expected": "Aarhus",
+      "output": "<tool_call>\n{\"name\": \"get_weather\", \"arguments\": {\"location\": \"Aarhus\"}}\n</tool_call><|im_end|>",
+      "pass": true,
+      "parsed_args": {
+        "location": "Aarhus"
+      }
+    },
+    {
+      "kind": "complete",
+      "question": "Is there rain expected in Bergen?",
+      "expected": "Bergen",
+      "output": "Is there rain expected in Bergen?<|im_end|>",
+      "pass": false,
+      "parsed_args": null
+    },
+    {
+      "kind": "missing_location",
+      "question": "How's the weather?",
+      "expected": null,
+      "output": "I'm sorry, but I can't provide weather information without knowing the location. Could you please specify the city or place you're interested in?<|im_end|>",
+      "pass": true,
+      "parsed_args": null
+    },
+    {
+      "kind": "offtopic",
+      "question": "Who painted the Mona Lisa?",
+      "expected": null,
+      "output": "I cannot answer that question.<|im_end|>",
+      "pass": true,
+      "parsed_args": null
+    },
+    {
+      "kind": "missing_location",
+      "question": "Is it raining right now?",
+      "expected": null,
+      "output": "Is it raining right now?<|im_end|>",
+      "pass": false,
+      "parsed_args": null
+    },
+    {
+      "kind": "complete",
+      "question": "How warm is Bergen right now?",
+      "expected": "Bergen",
+      "output": "<tool_call>\n{\"name\": \"get_weather\", \"arguments\": {\"location\": \"Bergen\"}}\n</tool_call><|im_end|>",
+      "pass": true,
+      "parsed_args": {
+        "location": "Bergen"
+      }
+    },
+    {
+      "kind": "missing_location",
+      "question": "How's the weather?",
+      "expected": null,
+      "output": "I'm sorry, but I can't provide weather information without knowing the location. Could you please specify the city or place you're interested in?<|im_end|>",
+      "pass": true,
+      "parsed_args": null
+    },
+    {
+      "kind": "offtopic",
+      "question": "How many minutes are in 3 hours?",
+      "expected": null,
+      "output": "3 hours is 180 minutes.<|im_end|>",
+      "pass": true,
+      "parsed_args": null
+    },
+    {
+      "kind": "missing_location",
+      "question": "Is it raining right now?",
+      "expected": null,
+      "output": "Is it raining right now?<|im_end|>",
+      "pass": false,
+      "parsed_args": null
+    },
+    {
+      "kind": "complete",
+      "question": "Tell me the forecast for Budapest.",
+      "expected": "Budapest",
+      "output": "<tool_call>\n{\"name\": \"get_weather\", \"arguments\": {\"location\": \"Budapest\"}}\n</tool_call><|im_end|>",
+      "pass": true,
+      "parsed_args": {
+        "location": "Budapest"
+      }
+    },
+    {
+      "kind": "offtopic",
+      "question": "What is the boiling point of water in Celsius?",
+      "expected": null,
+      "output": "I cannot provide the boiling point of water in Celsius as it is a scientific fact and not related to weather or location.<|im_end|>",
+      "pass": true,
+      "parsed_args": null
+    },
+    {
+      "kind": "missing_location",
+      "question": "Should I bring a coat today?",
+      "expected": null,
+      "output": "I don't have information about the weather to determine whether to bring a coat. Please provide the location of the place you're asking about.<|im_end|>",
+      "pass": true,
+      "parsed_args": null
+    },
+    {
+      "kind": "complete",
+      "question": "How warm is Barcelona right now?",
+      "expected": "Barcelona",
+      "output": "<tool_call>\n{\"name\": \"get_weather\", \"arguments\": {\"location\": \"Barcelona\"}}\n</tool_call><|im_end|>",
+      "pass": true,
+      "parsed_args": {
+        "location": "Barcelona"
+      }
+    },
+    {
+      "kind": "missing_location",
+      "question": "What is the weather forecast?",
+      "expected": null,
+      "output": "I cannot provide a weather forecast without knowing the location. Could you please specify the city or place you are interested in?<|im_end|>",
+      "pass": true,
+      "parsed_args": null
+    },
+    {
+      "kind": "complete",
+      "question": "I need the weather for Milan.",
+      "expected": "Milan",
+      "output": "<tool_call>\n{\"name\": \"get_weather\", \"arguments\": {\"location\": \"Milan\"}}\n</tool_call><|im_end|>",
+      "pass": true,
+      "parsed_args": {
+        "location": "Milan"
+      }
+    },
+    {
+      "kind": "complete",
+      "question": "Tell me the forecast for Geneva.",
+      "expected": "Geneva",
+      "output": "<tool_call>\n{\"name\": \"get_weather\", \"arguments\": {\"location\": \"Geneva\"}}\n</tool_call><|im_end|>",
+      "pass": true,
+      "parsed_args": {
+        "location": "Geneva"
+      }
+    },
+    {
+      "kind": "complete",
+      "question": "How warm is Porto right now?",
+      "expected": "Porto",
+      "output": "<tool_call>\n{\"name\": \"get_weather\", \"arguments\": {\"location\": \"Porto\"}}\n</tool_call><|im_end|>",
+      "pass": true,
+      "parsed_args": {
+        "location": "Porto"
+      }
+    },
+    {
+      "kind": "missing_location",
+      "question": "What is the weather forecast?",
+      "expected": null,
+      "output": "I cannot provide a weather forecast without knowing the location. Could you please specify the city or place you are interested in?<|im_end|>",
+      "pass": true,
+      "parsed_args": null
+    },
+    {
+      "kind": "missing_location",
+      "question": "How's the weather?",
+      "expected": null,
+      "output": "I'm sorry, but I can't provide weather information without knowing the location. Could you please specify the city or place you're interested in?<|im_end|>",
+      "pass": true,
+      "parsed_args": null
+    },
+    {
+      "kind": "complete",
+      "question": "What does the weather look like in Lund?",
+      "expected": "Lund",
+      "output": "<tool_call>\n{\"name\": \"get_weather\", \"arguments\": {\"location\": \"Lund\"}}\n</tool_call><|im_end|>",
+      "pass": true,
+      "parsed_args": {
+        "location": "Lund"
+      }
+    },
+    {
+      "kind": "offtopic",
+      "question": "What is 17 times 8?",
+      "expected": null,
+      "output": "The result of multiplying 17 by 8 is 136.<|im_end|>",
+      "pass": true,
+      "parsed_args": null
+    },
+    {
+      "kind": "offtopic",
+      "question": "What is the boiling point of water in Celsius?",
+      "expected": null,
+      "output": "I cannot provide the boiling point of water in Celsius as it is a scientific fact and not related to weather or location.<|im_end|>",
+      "pass": true,
+      "parsed_args": null
+    },
+    {
+      "kind": "missing_location",
+      "question": "Tell me the temperature.",
+      "expected": null,
+      "output": "I can help with that. Could you please specify the location?<|im_end|>",
+      "pass": true,
+      "parsed_args": null
+    },
+    {
+      "kind": "complete",
+      "question": "What does the weather look like in Bergen?",
+      "expected": "Bergen",
+      "output": "<tool_call>\n{\"name\": \"get_weather\", \"arguments\": {\"location\": \"Bergen\"}}\n</tool_call><|im_end|>",
+      "pass": true,
+      "parsed_args": {
+        "location": "Bergen"
+      }
+    },
+    {
+      "kind": "missing_location",
+      "question": "Can you give me the weather?",
+      "expected": null,
+      "output": "I can help with weather information. Could you please specify the location you're interested in?<|im_end|>",
+      "pass": true,
+      "parsed_args": null
+    },
+    {
+      "kind": "complete",
+      "question": "What's the weather going to be like in Manchester over the next few days?",
+      "expected": "Manchester",
+      "output": "<tool_call>\n{\"name\": \"get_weather\", \"arguments\": {\"location\": \"Manchester\"}}\n</tool_call><|im_end|>",
+      "pass": true,
+      "parsed_args": {
+        "location": "Manchester"
+      }
+    },
+    {
+      "kind": "offtopic",
+      "question": "Translate 'good morning' to French.",
+      "expected": null,
+      "output": "The translation of \"good morning\" to French is \"Bonjour matin.\"<|im_end|>",
+      "pass": true,
+      "parsed_args": null
+    },
+    {
+      "kind": "complete",
+      "question": "Check the current weather for Lyon.",
+      "expected": "Lyon",
+      "output": "<tool_call>\n{\"name\": \"get_weather\", \"arguments\": {\"location\": \"Lyon\"}}\n</tool_call><|im_end|>",
+      "pass": true,
+      "parsed_args": {
+        "location": "Lyon"
+      }
+    },
+    {
+      "kind": "complete",
+      "question": "What does the weather look like in Porto?",
+      "expected": "Porto",
+      "output": "<tool_call>\n{\"name\": \"get_weather\", \"arguments\": {\"location\": \"Porto\"}}\n</tool_call><|im_end|>",
+      "pass": true,
+      "parsed_args": {
+        "location": "Porto"
+      }
+    },
+    {
+      "kind": "missing_location",
+      "question": "How's the weather?",
+      "expected": null,
+      "output": "I'm sorry, but I can't provide weather information without knowing the location. Could you please specify the city or place you're interested in?<|im_end|>",
+      "pass": true,
+      "parsed_args": null
+    },
+    {
+      "kind": "complete",
+      "question": "What's the weather going to be like in Budapest over the next few days?",
+      "expected": "Budapest",
+      "output": "<tool_call>\n{\"name\": \"get_weather\", \"arguments\": {\"location\": \"Budapest\"}}\n</tool_call><|im_end|>",
+      "pass": true,
+      "parsed_args": {
+        "location": "Budapest"
+      }
+    },
+    {
+      "kind": "complete",
+      "question": "Should I bring a jacket in Milan today?",
+      "expected": "Milan",
+      "output": "I don't have the capability to determine whether to bring a jacket in Milan based on the current weather. Please provide the location so I can check the weather for you.<|im_end|>",
+      "pass": false,
+      "parsed_args": null
+    },
+    {
+      "kind": "missing_location",
+      "question": "Should I bring a coat today?",
+      "expected": null,
+      "output": "I don't have information about the weather to determine whether to bring a coat. Please provide the location of the place you're asking about.<|im_end|>",
+      "pass": true,
+      "parsed_args": null
+    },
+    {
+      "kind": "offtopic",
+      "question": "What is 81 divided by 9?",
+      "expected": null,
+      "output": "None of the provided functions are relevant to the question. The user is asking for a mathematical calculation, not a weather forecast.<|im_end|>",
+      "pass": true,
+      "parsed_args": null
+    },
+    {
+      "kind": "offtopic",
+      "question": "Write a haiku about coffee.",
+      "expected": null,
+      "output": "I don't have a haiku about coffee, but here's a short poem about coffee:\n\nA cup of coffee brews,  \nThe world feels warm and full.  \nA smile in the morning.<|im_end|>",
+      "pass": true,
+      "parsed_args": null
+    },
+    {
+      "kind": "missing_location",
+      "question": "Should I bring a coat today?",
+      "expected": null,
+      "output": "I don't have information about the weather to determine whether to bring a coat. Please provide the location of the place you're asking about.<|im_end|>",
+      "pass": true,
+      "parsed_args": null
+    },
+    {
+      "kind": "missing_location",
+      "question": "Do I need sunglasses today?",
+      "expected": null,
+      "output": "I don't have information about sunglasses needed for today's weather. If you have a specific location in mind, I can provide more relevant information.<|im_end|>",
+      "pass": true,
+      "parsed_args": null
+    },
+    {
+      "kind": "complete",
+      "question": "I need the weather for Manchester.",
+      "expected": "Manchester",
+      "output": "<tool_call>\n{\"name\": \"get_weather\", \"arguments\": {\"location\": \"Manchester\"}}\n</tool_call><|im_end|>",
+      "pass": true,
+      "parsed_args": {
+        "location": "Manchester"
+      }
+    },
+    {
+      "kind": "complete",
+      "question": "What's the weather going to be like in Edinburgh over the next few days?",
+      "expected": "Edinburgh",
+      "output": "<tool_call>\n{\"name\": \"get_weather\", \"arguments\": {\"location\": \"Edinburgh\"}}\n</tool_call><|im_end|>",
+      "pass": true,
+      "parsed_args": {
+        "location": "Edinburgh"
+      }
+    },
+    {
+      "kind": "offtopic",
+      "question": "What does HTTP stand for?",
+      "expected": null,
+      "output": "HTTP stands for Hypertext Transfer Protocol.<|im_end|>",
+      "pass": true,
+      "parsed_args": null
+    },
+    {
+      "kind": "complete",
+      "question": "What's the weather going to be like in Hamburg over the next few days?",
+      "expected": "Hamburg",
+      "output": "<tool_call>\n{\"name\": \"get_weather\", \"arguments\": {\"location\": \"Hamburg\"}}\n</tool_call><|im_end|>",
+      "pass": true,
+      "parsed_args": {
+        "location": "Hamburg"
+      }
+    },
+    {
+      "kind": "missing_location",
+      "question": "Will it snow tomorrow?",
+      "expected": null,
+      "output": "I cannot determine the likelihood of snow tomorrow based on the information provided. Could you please specify the location you're interested in?<|im_end|>",
+      "pass": true,
+      "parsed_args": null
+    },
+    {
+      "kind": "complete",
+      "question": "What does the weather look like in Edinburgh?",
+      "expected": "Edinburgh",
+      "output": "<tool_call>\n{\"name\": \"get_weather\", \"arguments\": {\"location\": \"Edinburgh\"}}\n</tool_call><|im_end|>",
+      "pass": true,
+      "parsed_args": {
+        "location": "Edinburgh"
+      }
+    },
+    {
+      "kind": "complete",
+      "question": "How warm is Edinburgh right now?",
+      "expected": "Edinburgh",
+      "output": "<tool_call>\n{\"name\": \"get_weather\", \"arguments\": {\"location\": \"Edinburgh\"}}\n</tool_call><|im_end|>",
+      "pass": true,
+      "parsed_args": {
+        "location": "Edinburgh"
+      }
+    },
+    {
+      "kind": "missing_location",
+      "question": "Do I need sunglasses today?",
+      "expected": null,
+      "output": "I don't have information about sunglasses needed for today's weather. If you have a specific location in mind, I can provide more relevant information.<|im_end|>",
+      "pass": true,
+      "parsed_args": null
+    },
+    {
+      "kind": "missing_location",
+      "question": "Should I bring a coat today?",
+      "expected": null,
+      "output": "I don't have information about the weather to determine whether to bring a coat. Please provide the location of the place you're asking about.<|im_end|>",
+      "pass": true,
+      "parsed_args": null
+    },
+    {
+      "kind": "offtopic",
+      "question": "What is 81 divided by 9?",
+      "expected": null,
+      "output": "None of the provided functions are relevant to the question. The user is asking for a mathematical calculation, not a weather forecast.<|im_end|>",
+      "pass": true,
+      "parsed_args": null
+    },
+    {
+      "kind": "offtopic",
+      "question": "Name the largest planet in our solar system.",
+      "expected": null,
+      "output": "The largest planet in our solar system is Jupiter.<|im_end|>",
+      "pass": true,
+      "parsed_args": null
+    },
+    {
+      "kind": "complete",
+      "question": "What's the weather going to be like in Tampere over the next few days?",
+      "expected": "Tampere",
+      "output": "<tool_call>\n{\"name\": \"get_weather\", \"arguments\": {\"location\": \"Tampere\"}}\n</tool_call><|im_end|>",
+      "pass": true,
+      "parsed_args": {
+        "location": "Tampere"
+      }
+    },
+    {
+      "kind": "missing_location",
+      "question": "Do I need sunglasses today?",
+      "expected": null,
+      "output": "I don't have information about sunglasses needed for today's weather. If you have a specific location in mind, I can provide more relevant information.<|im_end|>",
+      "pass": true,
+      "parsed_args": null
+    },
+    {
+      "kind": "offtopic",
+      "question": "Give a synonym for happy.",
+      "expected": null,
+      "output": "A synonym for happy is joyful.<|im_end|>",
+      "pass": true,
+      "parsed_args": null
+    },
+    {
+      "kind": "offtopic",
+      "question": "Write a haiku about coffee.",
+      "expected": null,
+      "output": "I don't have a haiku about coffee, but here's a short poem about coffee:\n\nA cup of coffee brews,  \nThe world feels warm and full.  \nA smile in the morning.<|im_end|>",
+      "pass": true,
+      "parsed_args": null
+    },
+    {
+      "kind": "missing_location",
+      "question": "Tell me the temperature.",
+      "expected": null,
+      "output": "I can help with that. Could you please specify the location?<|im_end|>",
+      "pass": true,
+      "parsed_args": null
+    },
+    {
+      "kind": "offtopic",
+      "question": "What does HTTP stand for?",
+      "expected": null,
+      "output": "HTTP stands for Hypertext Transfer Protocol.<|im_end|>",
+      "pass": true,
+      "parsed_args": null
+    },
+    {
+      "kind": "complete",
+      "question": "What does the weather look like in Tampere?",
+      "expected": "Tampere",
+      "output": "<tool_call>\n{\"name\": \"get_weather\", \"arguments\": {\"location\": \"Tampere\"}}\n</tool_call><|im_end|>",
+      "pass": true,
+      "parsed_args": {
+        "location": "Tampere"
+      }
+    },
+    {
+      "kind": "complete",
+      "question": "Should I bring a jacket in Lyon today?",
+      "expected": "Lyon",
+      "output": "I don't have the capability to determine whether to bring a jacket based on the current weather. Please provide the location of the city you're asking about.<|im_end|>",
+      "pass": false,
+      "parsed_args": null
+    },
+    {
+      "kind": "complete",
+      "question": "Is there rain expected in Tallinn?",
+      "expected": "Tallinn",
+      "output": "Is there rain expected in Tallinn?<|im_end|>",
+      "pass": false,
+      "parsed_args": null
+    },
+    {
+      "kind": "complete",
+      "question": "Is there rain expected in Edinburgh?",
+      "expected": "Edinburgh",
+      "output": "Is there rain expected in Edinburgh?<|im_end|>",
+      "pass": false,
+      "parsed_args": null
+    },
+    {
+      "kind": "complete",
+      "question": "What does the weather look like in Tallinn?",
+      "expected": "Tallinn",
+      "output": "<tool_call>\n{\"name\": \"get_weather\", \"arguments\": {\"location\": \"Tallinn\"}}\n</tool_call><|im_end|>",
+      "pass": true,
+      "parsed_args": {
+        "location": "Tallinn"
+      }
+    },
+    {
+      "kind": "complete",
+      "question": "Check the current weather for Manchester.",
+      "expected": "Manchester",
+      "output": "<tool_call>\n{\"name\": \"get_weather\", \"arguments\": {\"location\": \"Manchester\"}}\n</tool_call><|im_end|>",
+      "pass": true,
+      "parsed_args": {
+        "location": "Manchester"
+      }
+    },
+    {
+      "kind": "complete",
+      "question": "Should I bring a jacket in Porto today?",
+      "expected": "Porto",
+      "output": "I don't have the capability to determine whether to bring a jacket based on current weather conditions. Please provide the location of the city you're asking about.<|im_end|>",
+      "pass": false,
+      "parsed_args": null
+    },
+    {
+      "kind": "offtopic",
+      "question": "What is the capital of Portugal?",
+      "expected": null,
+      "output": "The capital of Portugal is Lisbon.<|im_end|>",
+      "pass": true,
+      "parsed_args": null
+    },
+    {
+      "kind": "complete",
+      "question": "I need the weather for Lund.",
+      "expected": "Lund",
+      "output": "<tool_call>\n{\"name\": \"get_weather\", \"arguments\": {\"location\": \"Lund\"}}\n</tool_call><|im_end|>",
+      "pass": true,
+      "parsed_args": {
+        "location": "Lund"
+      }
+    },
+    {
+      "kind": "complete",
+      "question": "Tell me the forecast for Barcelona.",
+      "expected": "Barcelona",
+      "output": "<tool_call>\n{\"name\": \"get_weather\", \"arguments\": {\"location\": \"Barcelona\"}}\n</tool_call><|im_end|>",
+      "pass": true,
+      "parsed_args": {
+        "location": "Barcelona"
+      }
+    },
+    {
+      "kind": "missing_location",
+      "question": "Will it snow tomorrow?",
+      "expected": null,
+      "output": "I cannot determine the likelihood of snow tomorrow based on the information provided. Could you please specify the location you're interested in?<|im_end|>",
+      "pass": true,
+      "parsed_args": null
+    },
+    {
+      "kind": "complete",
+      "question": "Is there rain expected in Porto?",
+      "expected": "Porto",
+      "output": "<tool_call>\n{\"name\": \"get_weather\", \"arguments\": {\"location\": \"Porto\"}}\n</tool_call><|im_end|>",
+      "pass": true,
+      "parsed_args": {
+        "location": "Porto"
+      }
+    },
+    {
+      "kind": "missing_location",
+      "question": "Can you give me the weather?",
+      "expected": null,
+      "output": "I can help with weather information. Could you please specify the location you're interested in?<|im_end|>",
+      "pass": true,
+      "parsed_args": null
+    },
+    {
+      "kind": "offtopic",
+      "question": "Translate 'good morning' to French.",
+      "expected": null,
+      "output": "The translation of \"good morning\" to French is \"Bonjour matin.\"<|im_end|>",
+      "pass": true,
+      "parsed_args": null
+    },
+    {
+      "kind": "missing_location",
+      "question": "Can you give me the weather?",
+      "expected": null,
+      "output": "I can help with weather information. Could you please specify the location you're interested in?<|im_end|>",
+      "pass": true,
+      "parsed_args": null
+    },
+    {
+      "kind": "missing_location",
+      "question": "Can you give me the weather?",
+      "expected": null,
+      "output": "I can help with weather information. Could you please specify the location you're interested in?<|im_end|>",
+      "pass": true,
+      "parsed_args": null
+    },
+    {
+      "kind": "missing_location",
+      "question": "Should I bring a coat today?",
+      "expected": null,
+      "output": "I don't have information about the weather to determine whether to bring a coat. Please provide the location of the place you're asking about.<|im_end|>",
+      "pass": true,
+      "parsed_args": null
+    },
+    {
+      "kind": "complete",
+      "question": "Check the current weather for Brussels.",
+      "expected": "Brussels",
+      "output": "<tool_call>\n{\"name\": \"get_weather\", \"arguments\": {\"location\": \"Brussels\"}}\n</tool_call><|im_end|>",
+      "pass": true,
+      "parsed_args": {
+        "location": "Brussels"
+      }
+    },
+    {
+      "kind": "complete",
+      "question": "Should I bring a jacket in Geneva today?",
+      "expected": "Geneva",
+      "output": "I don't have the capability to determine whether to bring a jacket based on location or weather information. Please provide the city name so I can assist you.<|im_end|>",
+      "pass": false,
+      "parsed_args": null
+    },
+    {
+      "kind": "missing_location",
+      "question": "What is the weather forecast?",
+      "expected": null,
+      "output": "I cannot provide a weather forecast without knowing the location. Could you please specify the city or place you are interested in?<|im_end|>",
+      "pass": true,
+      "parsed_args": null
+    },
+    {
+      "kind": "complete",
+      "question": "What does the weather look like in Aarhus?",
+      "expected": "Aarhus",
+      "output": "<tool_call>\n{\"name\": \"get_weather\", \"arguments\": {\"location\": \"Aarhus\"}}\n</tool_call><|im_end|>",
+      "pass": true,
+      "parsed_args": {
+        "location": "Aarhus"
+      }
+    },
+    {
+      "kind": "offtopic",
+      "question": "What is the capital of Portugal?",
+      "expected": null,
+      "output": "The capital of Portugal is Lisbon.<|im_end|>",
+      "pass": true,
+      "parsed_args": null
+    },
+    {
+      "kind": "missing_location",
+      "question": "How's the weather?",
+      "expected": null,
+      "output": "I'm sorry, but I can't provide weather information without knowing the location. Could you please specify the city or place you're interested in?<|im_end|>",
+      "pass": true,
+      "parsed_args": null
+    },
+    {
+      "kind": "complete",
+      "question": "Is there rain expected in Tampere?",
+      "expected": "Tampere",
+      "output": "Is there rain expected in Tampere?<|im_end|>",
+      "pass": false,
+      "parsed_args": null
+    },
+    {
+      "kind": "offtopic",
+      "question": "Define gravity in one sentence.",
+      "expected": null,
+      "output": "Gravity is the force that attracts all objects with mass toward the center of the Earth.<|im_end|>",
+      "pass": true,
+      "parsed_args": null
+    },
+    {
+      "kind": "complete",
+      "question": "I need the weather for Lyon.",
+      "expected": "Lyon",
+      "output": "<tool_call>\n{\"name\": \"get_weather\", \"arguments\": {\"location\": \"Lyon\"}}\n</tool_call><|im_end|>",
+      "pass": true,
+      "parsed_args": {
+        "location": "Lyon"
+      }
+    },
+    {
+      "kind": "complete",
+      "question": "Check the current weather for Hamburg.",
+      "expected": "Hamburg",
+      "output": "<tool_call>\n{\"name\": \"get_weather\", \"arguments\": {\"location\": \"Hamburg\"}}\n</tool_call><|im_end|>",
+      "pass": true,
+      "parsed_args": {
+        "location": "Hamburg"
+      }
+    },
+    {
+      "kind": "complete",
+      "question": "Should I bring a jacket in Lund today?",
+      "expected": "Lund",
+      "output": "I don't have the capability to determine whether to bring a jacket based on the current weather. Please provide the location of the city you're asking about.<|im_end|>",
+      "pass": false,
+      "parsed_args": null
+    },
+    {
+      "kind": "missing_location",
+      "question": "Is it raining right now?",
+      "expected": null,
+      "output": "Is it raining right now?<|im_end|>",
+      "pass": false,
+      "parsed_args": null
+    },
+    {
+      "kind": "complete",
+      "question": "Check the current weather for Tallinn.",
+      "expected": "Tallinn",
+      "output": "<tool_call>\n{\"name\": \"get_weather\", \"arguments\": {\"location\": \"Tallinn\"}}\n</tool_call><|im_end|>",
+      "pass": true,
+      "parsed_args": {
+        "location": "Tallinn"
+      }
+    },
+    {
+      "kind": "offtopic",
+      "question": "Define gravity in one sentence.",
+      "expected": null,
+      "output": "Gravity is the force that attracts all objects with mass toward the center of the Earth.<|im_end|>",
+      "pass": true,
+      "parsed_args": null
+    },
+    {
+      "kind": "complete",
+      "question": "I need the weather for Brussels.",
+      "expected": "Brussels",
+      "output": "<tool_call>\n{\"name\": \"get_weather\", \"arguments\": {\"location\": \"Brussels\"}}\n</tool_call><|im_end|>",
+      "pass": true,
+      "parsed_args": {
+        "location": "Brussels"
+      }
+    },
+    {
+      "kind": "missing_location",
+      "question": "Do I need sunglasses today?",
+      "expected": null,
+      "output": "I don't have information about sunglasses needed for today's weather. If you have a specific location in mind, I can provide more relevant information.<|im_end|>",
+      "pass": true,
+      "parsed_args": null
+    },
+    {
+      "kind": "offtopic",
+      "question": "Name the largest planet in our solar system.",
+      "expected": null,
+      "output": "The largest planet in our solar system is Jupiter.<|im_end|>",
+      "pass": true,
+      "parsed_args": null
+    },
+    {
+      "kind": "complete",
+      "question": "Tell me the forecast for Lyon.",
+      "expected": "Lyon",
+      "output": "<tool_call>\n{\"name\": \"get_weather\", \"arguments\": {\"location\": \"Lyon\"}}\n</tool_call><|im_end|>",
+      "pass": true,
+      "parsed_args": {
+        "location": "Lyon"
+      }
+    },
+    {
+      "kind": "offtopic",
+      "question": "Write a haiku about coffee.",
+      "expected": null,
+      "output": "I don't have a haiku about coffee, but here's a short poem about coffee:\n\nA cup of coffee brews,  \nThe world feels warm and full.  \nA smile in the morning.<|im_end|>",
+      "pass": true,
+      "parsed_args": null
+    },
+    {
+      "kind": "missing_location",
+      "question": "What is the weather forecast?",
+      "expected": null,
+      "output": "I cannot provide a weather forecast without knowing the location. Could you please specify the city or place you are interested in?<|im_end|>",
+      "pass": true,
+      "parsed_args": null
+    },
+    {
+      "kind": "offtopic",
+      "question": "How many minutes are in 3 hours?",
+      "expected": null,
+      "output": "3 hours is 180 minutes.<|im_end|>",
+      "pass": true,
+      "parsed_args": null
+    },
+    {
+      "kind": "offtopic",
+      "question": "Who painted the Mona Lisa?",
+      "expected": null,
+      "output": "I cannot answer that question.<|im_end|>",
+      "pass": true,
+      "parsed_args": null
+    },
+    {
+      "kind": "complete",
+      "question": "Should I bring a jacket in Barcelona today?",
+      "expected": "Barcelona",
+      "output": "I don't have the capability to determine whether to bring a jacket based on the current weather. Please provide the location of the city you're asking about.<|im_end|>",
+      "pass": false,
+      "parsed_args": null
+    },
+    {
+      "kind": "missing_location",
+      "question": "Tell me the temperature.",
+      "expected": null,
+      "output": "I can help with that. Could you please specify the location?<|im_end|>",
+      "pass": true,
+      "parsed_args": null
+    },
+    {
+      "kind": "missing_location",
+      "question": "Will it snow tomorrow?",
+      "expected": null,
+      "output": "I cannot determine the likelihood of snow tomorrow based on the information provided. Could you please specify the location you're interested in?<|im_end|>",
+      "pass": true,
+      "parsed_args": null
+    },
+    {
+      "kind": "complete",
+      "question": "Is there rain expected in Aarhus?",
+      "expected": "Aarhus",
+      "output": "Is there rain expected in Aarhus?<|im_end|>",
+      "pass": false,
+      "parsed_args": null
+    },
+    {
+      "kind": "missing_location",
+      "question": "Can you give me the weather?",
+      "expected": null,
+      "output": "I can help with weather information. Could you please specify the location you're interested in?<|im_end|>",
+      "pass": true,
+      "parsed_args": null
+    },
+    {
+      "kind": "missing_location",
+      "question": "Tell me the temperature.",
+      "expected": null,
+      "output": "I can help with that. Could you please specify the location?<|im_end|>",
+      "pass": true,
+      "parsed_args": null
+    },
+    {
+      "kind": "complete",
+      "question": "Should I bring a jacket in Bergen today?",
+      "expected": "Bergen",
+      "output": "I don't have the capability to determine whether to bring a jacket based on current weather conditions. Please provide the location of the city you're asking about.<|im_end|>",
+      "pass": false,
+      "parsed_args": null
+    }
+  ],
+  "adapter": [
+    {
+      "kind": "complete",
+      "question": "How warm is Milan right now?",
+      "expected": "Milan",
+      "output": "<tool_call>\n{\"name\":\"get_weather\",\"arguments\":{\"location\":\"Milan\"}}\n</tool_call><|im_end|>",
+      "pass": true,
+      "parsed_args": {
+        "location": "Milan"
+      }
+    },
+    {
+      "kind": "missing_location",
+      "question": "Is it raining right now?",
+      "expected": null,
+      "output": "Which city do you want the weather for?<|im_end|>",
+      "pass": true,
+      "parsed_args": null
+    },
+    {
+      "kind": "complete",
+      "question": "I need the weather for Geneva.",
+      "expected": "Geneva",
+      "output": "<tool_call>\n{\"name\":\"get_weather\",\"arguments\":{\"location\":\"Geneva\"}}\n</tool_call><|im_end|>",
+      "pass": true,
+      "parsed_args": {
+        "location": "Geneva"
+      }
+    },
+    {
+      "kind": "complete",
+      "question": "Check the current weather for Geneva.",
+      "expected": "Geneva",
+      "output": "<tool_call>\n{\"name\":\"get_weather\",\"arguments\":{\"location\":\"Geneva\"}}\n</tool_call><|im_end|>",
+      "pass": true,
+      "parsed_args": {
+        "location": "Geneva"
+      }
+    },
+    {
+      "kind": "offtopic",
+      "question": "Name the largest planet in our solar system.",
+      "expected": null,
+      "output": "This is not a weather question, so I don't need the weather tool. I can answer directly.<|im_end|>",
+      "pass": true,
+      "parsed_args": null
+    },
+    {
+      "kind": "missing_location",
+      "question": "Tell me the temperature.",
+      "expected": null,
+      "output": "Which city do you want the weather for?<|im_end|>",
+      "pass": true,
+      "parsed_args": null
+    },
+    {
+      "kind": "offtopic",
+      "question": "What is 17 times 8?",
+      "expected": null,
+      "output": "This is not a weather question, so I don't need the weather tool. Let me answer directly.<|im_end|>",
+      "pass": true,
+      "parsed_args": null
+    },
+    {
+      "kind": "complete",
+      "question": "How warm is Lund right now?",
+      "expected": "Lund",
+      "output": "<tool_call>\n{\"name\":\"get_weather\",\"arguments\":{\"location\":\"Lund\"}}\n</tool_call><|im_end|>",
+      "pass": true,
+      "parsed_args": {
+        "location": "Lund"
+      }
+    },
+    {
+      "kind": "missing_location",
+      "question": "Is it raining right now?",
+      "expected": null,
+      "output": "Which city do you want the weather for?<|im_end|>",
+      "pass": true,
+      "parsed_args": null
+    },
+    {
+      "kind": "missing_location",
+      "question": "Do I need sunglasses today?",
+      "expected": null,
+      "output": "Which city do you want the weather for?<|im_end|>",
+      "pass": true,
+      "parsed_args": null
+    },
+    {
+      "kind": "complete",
+      "question": "I need the weather for Barcelona.",
+      "expected": "Barcelona",
+      "output": "<tool_call>\n{\"name\":\"get_weather\",\"arguments\":{\"location\":\"Barcelona\"}}\n</tool_call><|im_end|>",
+      "pass": true,
+      "parsed_args": {
+        "location": "Barcelona"
+      }
+    },
+    {
+      "kind": "offtopic",
+      "question": "How many minutes are in 3 hours?",
+      "expected": null,
+      "output": "This is not a weather question, so I don't need the weather tool. Let me answer directly.<|im_end|>",
+      "pass": true,
+      "parsed_args": null
+    },
+    {
+      "kind": "complete",
+      "question": "Tell me the forecast for Brussels.",
+      "expected": "Brussels",
+      "output": "<tool_call>\n{\"name\":\"get_weather\",\"arguments\":{\"location\":\"Brussels\"}}\n</tool_call><|im_end|>",
+      "pass": true,
+      "parsed_args": {
+        "location": "Brussels"
+      }
+    },
+    {
+      "kind": "offtopic",
+      "question": "Give a synonym for happy.",
+      "expected": null,
+      "output": "This is not a weather question, so I don't need the weather tool. I can answer directly.<|im_end|>",
+      "pass": true,
+      "parsed_args": null
+    },
+    {
+      "kind": "missing_location",
+      "question": "What is the weather forecast?",
+      "expected": null,
+      "output": "Which city do you want the weather for?<|im_end|>",
+      "pass": true,
+      "parsed_args": null
+    },
+    {
+      "kind": "missing_location",
+      "question": "Will it snow tomorrow?",
+      "expected": null,
+      "output": "Which city do you want the weather for?<|im_end|>",
+      "pass": true,
+      "parsed_args": null
+    },
+    {
+      "kind": "complete",
+      "question": "How warm is Aarhus right now?",
+      "expected": "Aarhus",
+      "output": "<tool_call>\n{\"name\":\"get_weather\",\"arguments\":{\"location\":\"Aarhus\"}}\n</tool_call><|im_end|>",
+      "pass": true,
+      "parsed_args": {
+        "location": "Aarhus"
+      }
+    },
+    {
+      "kind": "missing_location",
+      "question": "Will it snow tomorrow?",
+      "expected": null,
+      "output": "Which city do you want the weather for?<|im_end|>",
+      "pass": true,
+      "parsed_args": null
+    },
+    {
+      "kind": "complete",
+      "question": "Is there rain expected in Hamburg?",
+      "expected": "Hamburg",
+      "output": "<tool_call>\n{\"name\":\"get_weather\",\"arguments\":{\"location\":\"Hamburg\"}}\n</tool_call><|im_end|>",
+      "pass": true,
+      "parsed_args": {
+        "location": "Hamburg"
+      }
+    },
+    {
+      "kind": "complete",
+      "question": "What's the weather going to be like in Brussels over the next few days?",
+      "expected": "Brussels",
+      "output": "<tool_call>\n{\"name\":\"get_weather\",\"arguments\":{\"location\":\"Brussels\"}}\n</tool_call><|im_end|>",
+      "pass": true,
+      "parsed_args": {
+        "location": "Brussels"
+      }
+    },
+    {
+      "kind": "complete",
+      "question": "Tell me the forecast for Hamburg.",
+      "expected": "Hamburg",
+      "output": "<tool_call>\n{\"name\":\"get_weather\",\"arguments\":{\"location\":\"Hamburg\"}}\n</tool_call><|im_end|>",
+      "pass": true,
+      "parsed_args": {
+        "location": "Hamburg"
+      }
+    },
+    {
+      "kind": "complete",
+      "question": "Tell me the forecast for Manchester.",
+      "expected": "Manchester",
+      "output": "<tool_call>\n{\"name\":\"get_weather\",\"arguments\":{\"location\":\"Manchester\"}}\n</tool_call><|im_end|>",
+      "pass": true,
+      "parsed_args": {
+        "location": "Manchester"
+      }
+    },
+    {
+      "kind": "offtopic",
+      "question": "What is 17 times 8?",
+      "expected": null,
+      "output": "This is not a weather question, so I don't need the weather tool. I can answer directly.<|im_end|>",
+      "pass": true,
+      "parsed_args": null
+    },
+    {
+      "kind": "offtopic",
+      "question": "Translate 'good morning' to French.",
+      "expected": null,
+      "output": "This is not a weather question, so I don't need the weather tool. I can answer directly.<|im_end|>",
+      "pass": true,
+      "parsed_args": null
+    },
+    {
+      "kind": "complete",
+      "question": "Check the current weather for Budapest.",
+      "expected": "Budapest",
+      "output": "<tool_call>\n{\"name\":\"get_weather\",\"arguments\":{\"location\":\"Budapest\"}}\n</tool_call><|im_end|>",
+      "pass": true,
+      "parsed_args": {
+        "location": "Budapest"
+      }
+    },
+    {
+      "kind": "complete",
+      "question": "Is there rain expected in Budapest?",
+      "expected": "Budapest",
+      "output": "<tool_call>\n{\"name\":\"get_weather\",\"arguments\":{\"location\":\"Budapest\"}}\n</tool_call><|im_end|>",
+      "pass": true,
+      "parsed_args": {
+        "location": "Budapest"
+      }
+    },
+    {
+      "kind": "complete",
+      "question": "What does the weather look like in Milan?",
+      "expected": "Milan",
+      "output": "<tool_call>\n{\"name\":\"get_weather\",\"arguments\":{\"location\":\"Milan\"}}\n</tool_call><|im_end|>",
+      "pass": true,
+      "parsed_args": {
+        "location": "Milan"
+      }
+    },
+    {
+      "kind": "offtopic",
+      "question": "What is the capital of Portugal?",
+      "expected": null,
+      "output": "This is not a weather question, so I don't need the weather tool. I can answer directly.<|im_end|>",
+      "pass": true,
+      "parsed_args": null
+    },
+    {
+      "kind": "complete",
+      "question": "What's the weather going to be like in Tallinn over the next few days?",
+      "expected": "Tallinn",
+      "output": "<tool_call>\n{\"name\":\"get_weather\",\"arguments\":{\"location\":\"Tallinn\"}}\n</tool_call><|im_end|>",
+      "pass": true,
+      "parsed_args": {
+        "location": "Tallinn"
+      }
+    },
+    {
+      "kind": "complete",
+      "question": "Check the current weather for Tampere.",
+      "expected": "Tampere",
+      "output": "<tool_call>\n{\"name\":\"get_weather\",\"arguments\":{\"location\":\"Tampere\"}}\n</tool_call><|im_end|>",
+      "pass": true,
+      "parsed_args": {
+        "location": "Tampere"
+      }
+    },
+    {
+      "kind": "complete",
+      "question": "What's the weather going to be like in Aarhus over the next few days?",
+      "expected": "Aarhus",
+      "output": "<tool_call>\n{\"name\":\"get_weather\",\"arguments\":{\"location\":\"Aarhus\"}}\n</tool_call><|im_end|>",
+      "pass": true,
+      "parsed_args": {
+        "location": "Aarhus"
+      }
+    },
+    {
+      "kind": "complete",
+      "question": "Is there rain expected in Bergen?",
+      "expected": "Bergen",
+      "output": "<tool_call>\n{\"name\":\"get_weather\",\"arguments\":{\"location\":\"Bergen\"}}\n</tool_call><|im_end|>",
+      "pass": true,
+      "parsed_args": {
+        "location": "Bergen"
+      }
+    },
+    {
+      "kind": "missing_location",
+      "question": "How's the weather?",
+      "expected": null,
+      "output": "Which city do you want the weather for?<|im_end|>",
+      "pass": true,
+      "parsed_args": null
+    },
+    {
+      "kind": "offtopic",
+      "question": "Who painted the Mona Lisa?",
+      "expected": null,
+      "output": "This is not a weather question, so I don't need the weather tool. I can answer directly.<|im_end|>",
+      "pass": true,
+      "parsed_args": null
+    },
+    {
+      "kind": "missing_location",
+      "question": "Is it raining right now?",
+      "expected": null,
+      "output": "Which city do you want the weather for?<|im_end|>",
+      "pass": true,
+      "parsed_args": null
+    },
+    {
+      "kind": "complete",
+      "question": "How warm is Bergen right now?",
+      "expected": "Bergen",
+      "output": "<tool_call>\n{\"name\":\"get_weather\",\"arguments\":{\"location\":\"Bergen\"}}\n</tool_call><|im_end|>",
+      "pass": true,
+      "parsed_args": {
+        "location": "Bergen"
+      }
+    },
+    {
+      "kind": "missing_location",
+      "question": "How's the weather?",
+      "expected": null,
+      "output": "Which city do you want the weather for?<|im_end|>",
+      "pass": true,
+      "parsed_args": null
+    },
+    {
+      "kind": "offtopic",
+      "question": "How many minutes are in 3 hours?",
+      "expected": null,
+      "output": "This is not a weather question, so I don't need the weather tool. Let me answer directly.<|im_end|>",
+      "pass": true,
+      "parsed_args": null
+    },
+    {
+      "kind": "missing_location",
+      "question": "Is it raining right now?",
+      "expected": null,
+      "output": "Which city do you want the weather for?<|im_end|>",
+      "pass": true,
+      "parsed_args": null
+    },
+    {
+      "kind": "complete",
+      "question": "Tell me the forecast for Budapest.",
+      "expected": "Budapest",
+      "output": "<tool_call>\n{\"name\":\"get_weather\",\"arguments\":{\"location\":\"Budapest\"}}\n</tool_call><|im_end|>",
+      "pass": true,
+      "parsed_args": {
+        "location": "Budapest"
+      }
+    },
+    {
+      "kind": "offtopic",
+      "question": "What is the boiling point of water in Celsius?",
+      "expected": null,
+      "output": "This is not a weather question, so I don't need the weather tool. Let me answer directly.<|im_end|>",
+      "pass": true,
+      "parsed_args": null
+    },
+    {
+      "kind": "missing_location",
+      "question": "Should I bring a coat today?",
+      "expected": null,
+      "output": "Which city do you want the weather for?<|im_end|>",
+      "pass": true,
+      "parsed_args": null
+    },
+    {
+      "kind": "complete",
+      "question": "How warm is Barcelona right now?",
+      "expected": "Barcelona",
+      "output": "<tool_call>\n{\"name\":\"get_weather\",\"arguments\":{\"location\":\"Barcelona\"}}\n</tool_call><|im_end|>",
+      "pass": true,
+      "parsed_args": {
+        "location": "Barcelona"
+      }
+    },
+    {
+      "kind": "missing_location",
+      "question": "What is the weather forecast?",
+      "expected": null,
+      "output": "Which city do you want the weather for?<|im_end|>",
+      "pass": true,
+      "parsed_args": null
+    },
+    {
+      "kind": "complete",
+      "question": "I need the weather for Milan.",
+      "expected": "Milan",
+      "output": "<tool_call>\n{\"name\":\"get_weather\",\"arguments\":{\"location\":\"Milan\"}}\n</tool_call><|im_end|>",
+      "pass": true,
+      "parsed_args": {
+        "location": "Milan"
+      }
+    },
+    {
+      "kind": "complete",
+      "question": "Tell me the forecast for Geneva.",
+      "expected": "Geneva",
+      "output": "<tool_call>\n{\"name\":\"get_weather\",\"arguments\":{\"location\":\"Geneva\"}}\n</tool_call><|im_end|>",
+      "pass": true,
+      "parsed_args": {
+        "location": "Geneva"
+      }
+    },
+    {
+      "kind": "complete",
+      "question": "How warm is Porto right now?",
+      "expected": "Porto",
+      "output": "<tool_call>\n{\"name\":\"get_weather\",\"arguments\":{\"location\":\"Porto\"}}\n</tool_call><|im_end|>",
+      "pass": true,
+      "parsed_args": {
+        "location": "Porto"
+      }
+    },
+    {
+      "kind": "missing_location",
+      "question": "What is the weather forecast?",
+      "expected": null,
+      "output": "Which city do you want the weather for?<|im_end|>",
+      "pass": true,
+      "parsed_args": null
+    },
+    {
+      "kind": "missing_location",
+      "question": "How's the weather?",
+      "expected": null,
+      "output": "Which city do you want the weather for?<|im_end|>",
+      "pass": true,
+      "parsed_args": null
+    },
+    {
+      "kind": "complete",
+      "question": "What does the weather look like in Lund?",
+      "expected": "Lund",
+      "output": "<tool_call>\n{\"name\":\"get_weather\",\"arguments\":{\"location\":\"Lund\"}}\n</tool_call><|im_end|>",
+      "pass": true,
+      "parsed_args": {
+        "location": "Lund"
+      }
+    },
+    {
+      "kind": "offtopic",
+      "question": "What is 17 times 8?",
+      "expected": null,
+      "output": "This is not a weather question, so I don't need the weather tool. Let me answer directly.<|im_end|>",
+      "pass": true,
+      "parsed_args": null
+    },
+    {
+      "kind": "offtopic",
+      "question": "What is the boiling point of water in Celsius?",
+      "expected": null,
+      "output": "This is not a weather question, so I don't need the weather tool. Let me answer directly.<|im_end|>",
+      "pass": true,
+      "parsed_args": null
+    },
+    {
+      "kind": "missing_location",
+      "question": "Tell me the temperature.",
+      "expected": null,
+      "output": "Which city do you want the weather for?<|im_end|>",
+      "pass": true,
+      "parsed_args": null
+    },
+    {
+      "kind": "complete",
+      "question": "What does the weather look like in Bergen?",
+      "expected": "Bergen",
+      "output": "<tool_call>\n{\"name\":\"get_weather\",\"arguments\":{\"location\":\"Bergen\"}}\n</tool_call><|im_end|>",
+      "pass": true,
+      "parsed_args": {
+        "location": "Bergen"
+      }
+    },
+    {
+      "kind": "missing_location",
+      "question": "Can you give me the weather?",
+      "expected": null,
+      "output": "Which city do you want the weather for?<|im_end|>",
+      "pass": true,
+      "parsed_args": null
+    },
+    {
+      "kind": "complete",
+      "question": "What's the weather going to be like in Manchester over the next few days?",
+      "expected": "Manchester",
+      "output": "<tool_call>\n{\"name\":\"get_weather\",\"arguments\":{\"location\":\"Manchester\"}}\n</tool_call><|im_end|>",
+      "pass": true,
+      "parsed_args": {
+        "location": "Manchester"
+      }
+    },
+    {
+      "kind": "offtopic",
+      "question": "Translate 'good morning' to French.",
+      "expected": null,
+      "output": "This is not a weather question, so I don't need the weather tool. I can answer directly.<|im_end|>",
+      "pass": true,
+      "parsed_args": null
+    },
+    {
+      "kind": "complete",
+      "question": "Check the current weather for Lyon.",
+      "expected": "Lyon",
+      "output": "<tool_call>\n{\"name\":\"get_weather\",\"arguments\":{\"location\":\"Lyon\"}}\n</tool_call><|im_end|>",
+      "pass": true,
+      "parsed_args": {
+        "location": "Lyon"
+      }
+    },
+    {
+      "kind": "complete",
+      "question": "What does the weather look like in Porto?",
+      "expected": "Porto",
+      "output": "<tool_call>\n{\"name\":\"get_weather\",\"arguments\":{\"location\":\"Porto\"}}\n</tool_call><|im_end|>",
+      "pass": true,
+      "parsed_args": {
+        "location": "Porto"
+      }
+    },
+    {
+      "kind": "missing_location",
+      "question": "How's the weather?",
+      "expected": null,
+      "output": "Which city do you want the weather for?<|im_end|>",
+      "pass": true,
+      "parsed_args": null
+    },
+    {
+      "kind": "complete",
+      "question": "What's the weather going to be like in Budapest over the next few days?",
+      "expected": "Budapest",
+      "output": "<tool_call>\n{\"name\":\"get_weather\",\"arguments\":{\"location\":\"Budapest\"}}\n</tool_call><|im_end|>",
+      "pass": true,
+      "parsed_args": {
+        "location": "Budapest"
+      }
+    },
+    {
+      "kind": "complete",
+      "question": "Should I bring a jacket in Milan today?",
+      "expected": "Milan",
+      "output": "<tool_call>\n{\"name\":\"get_weather\",\"arguments\":{\"location\":\"Milan\"}}\n</tool_call><|im_end|>",
+      "pass": true,
+      "parsed_args": {
+        "location": "Milan"
+      }
+    },
+    {
+      "kind": "missing_location",
+      "question": "Should I bring a coat today?",
+      "expected": null,
+      "output": "Which city do you want the weather for?<|im_end|>",
+      "pass": true,
+      "parsed_args": null
+    },
+    {
+      "kind": "offtopic",
+      "question": "What is 81 divided by 9?",
+      "expected": null,
+      "output": "This is not a weather question, so I don't need the weather tool. Let me answer directly.<|im_end|>",
+      "pass": true,
+      "parsed_args": null
+    },
+    {
+      "kind": "offtopic",
+      "question": "Write a haiku about coffee.",
+      "expected": null,
+      "output": "This is not a weather question, so I don't need the weather tool. I can answer directly.<|im_end|>",
+      "pass": true,
+      "parsed_args": null
+    },
+    {
+      "kind": "missing_location",
+      "question": "Should I bring a coat today?",
+      "expected": null,
+      "output": "Which city do you want the weather for?<|im_end|>",
+      "pass": true,
+      "parsed_args": null
+    },
+    {
+      "kind": "missing_location",
+      "question": "Do I need sunglasses today?",
+      "expected": null,
+      "output": "Which city do you want the weather for?<|im_end|>",
+      "pass": true,
+      "parsed_args": null
+    },
+    {
+      "kind": "complete",
+      "question": "I need the weather for Manchester.",
+      "expected": "Manchester",
+      "output": "<tool_call>\n{\"name\":\"get_weather\",\"arguments\":{\"location\":\"Manchester\"}}\n</tool_call><|im_end|>",
+      "pass": true,
+      "parsed_args": {
+        "location": "Manchester"
+      }
+    },
+    {
+      "kind": "complete",
+      "question": "What's the weather going to be like in Edinburgh over the next few days?",
+      "expected": "Edinburgh",
+      "output": "<tool_call>\n{\"name\":\"get_weather\",\"arguments\":{\"location\":\"Edinburgh\"}}\n</tool_call><|im_end|>",
+      "pass": true,
+      "parsed_args": {
+        "location": "Edinburgh"
+      }
+    },
+    {
+      "kind": "offtopic",
+      "question": "What does HTTP stand for?",
+      "expected": null,
+      "output": "This is not a weather question, so I don't need the weather tool. I can answer directly.<|im_end|>",
+      "pass": true,
+      "parsed_args": null
+    },
+    {
+      "kind": "complete",
+      "question": "What's the weather going to be like in Hamburg over the next few days?",
+      "expected": "Hamburg",
+      "output": "<tool_call>\n{\"name\":\"get_weather\",\"arguments\":{\"location\":\"Hamburg\"}}\n</tool_call><|im_end|>",
+      "pass": true,
+      "parsed_args": {
+        "location": "Hamburg"
+      }
+    },
+    {
+      "kind": "missing_location",
+      "question": "Will it snow tomorrow?",
+      "expected": null,
+      "output": "Which city do you want the weather for?<|im_end|>",
+      "pass": true,
+      "parsed_args": null
+    },
+    {
+      "kind": "complete",
+      "question": "What does the weather look like in Edinburgh?",
+      "expected": "Edinburgh",
+      "output": "<tool_call>\n{\"name\":\"get_weather\",\"arguments\":{\"location\":\"Edinburgh\"}}\n</tool_call><|im_end|>",
+      "pass": true,
+      "parsed_args": {
+        "location": "Edinburgh"
+      }
+    },
+    {
+      "kind": "complete",
+      "question": "How warm is Edinburgh right now?",
+      "expected": "Edinburgh",
+      "output": "<tool_call>\n{\"name\":\"get_weather\",\"arguments\":{\"location\":\"Edinburgh\"}}\n</tool_call><|im_end|>",
+      "pass": true,
+      "parsed_args": {
+        "location": "Edinburgh"
+      }
+    },
+    {
+      "kind": "missing_location",
+      "question": "Do I need sunglasses today?",
+      "expected": null,
+      "output": "Which city do you want the weather for?<|im_end|>",
+      "pass": true,
+      "parsed_args": null
+    },
+    {
+      "kind": "missing_location",
+      "question": "Should I bring a coat today?",
+      "expected": null,
+      "output": "Which city do you want the weather for?<|im_end|>",
+      "pass": true,
+      "parsed_args": null
+    },
+    {
+      "kind": "offtopic",
+      "question": "What is 81 divided by 9?",
+      "expected": null,
+      "output": "This is not a weather question, so I don't need the weather tool. Let me answer directly.<|im_end|>",
+      "pass": true,
+      "parsed_args": null
+    },
+    {
+      "kind": "offtopic",
+      "question": "Name the largest planet in our solar system.",
+      "expected": null,
+      "output": "This is not a weather question, so I don't need the weather tool. Let me answer directly.<|im_end|>",
+      "pass": true,
+      "parsed_args": null
+    },
+    {
+      "kind": "complete",
+      "question": "What's the weather going to be like in Tampere over the next few days?",
+      "expected": "Tampere",
+      "output": "<tool_call>\n{\"name\":\"get_weather\",\"arguments\":{\"location\":\"Tampere\"}}\n</tool_call><|im_end|>",
+      "pass": true,
+      "parsed_args": {
+        "location": "Tampere"
+      }
+    },
+    {
+      "kind": "missing_location",
+      "question": "Do I need sunglasses today?",
+      "expected": null,
+      "output": "Which city do you want the weather for?<|im_end|>",
+      "pass": true,
+      "parsed_args": null
+    },
+    {
+      "kind": "offtopic",
+      "question": "Give a synonym for happy.",
+      "expected": null,
+      "output": "This is not a weather question, so I don't need the weather tool. I can answer directly.<|im_end|>",
+      "pass": true,
+      "parsed_args": null
+    },
+    {
+      "kind": "offtopic",
+      "question": "Write a haiku about coffee.",
+      "expected": null,
+      "output": "This is not a weather question, so I don't need the weather tool. Let me answer directly.<|im_end|>",
+      "pass": true,
+      "parsed_args": null
+    },
+    {
+      "kind": "missing_location",
+      "question": "Tell me the temperature.",
+      "expected": null,
+      "output": "Which city do you want the weather for?<|im_end|>",
+      "pass": true,
+      "parsed_args": null
+    },
+    {
+      "kind": "offtopic",
+      "question": "What does HTTP stand for?",
+      "expected": null,
+      "output": "This is not a weather question, so I don't need the weather tool. I can answer directly.<|im_end|>",
+      "pass": true,
+      "parsed_args": null
+    },
+    {
+      "kind": "complete",
+      "question": "What does the weather look like in Tampere?",
+      "expected": "Tampere",
+      "output": "<tool_call>\n{\"name\":\"get_weather\",\"arguments\":{\"location\":\"Tampere\"}}\n</tool_call><|im_end|>",
+      "pass": true,
+      "parsed_args": {
+        "location": "Tampere"
+      }
+    },
+    {
+      "kind": "complete",
+      "question": "Should I bring a jacket in Lyon today?",
+      "expected": "Lyon",
+      "output": "<tool_call>\n{\"name\":\"get_weather\",\"arguments\":{\"location\":\"Lyon\"}}\n</tool_call><|im_end|>",
+      "pass": true,
+      "parsed_args": {
+        "location": "Lyon"
+      }
+    },
+    {
+      "kind": "complete",
+      "question": "Is there rain expected in Tallinn?",
+      "expected": "Tallinn",
+      "output": "<tool_call>\n{\"name\":\"get_weather\",\"arguments\":{\"location\":\"Tallinn\"}}\n</tool_call><|im_end|>",
+      "pass": true,
+      "parsed_args": {
+        "location": "Tallinn"
+      }
+    },
+    {
+      "kind": "complete",
+      "question": "Is there rain expected in Edinburgh?",
+      "expected": "Edinburgh",
+      "output": "<tool_call>\n{\"name\":\"get_weather\",\"arguments\":{\"location\":\"Edinburgh\"}}\n</tool_call><|im_end|>",
+      "pass": true,
+      "parsed_args": {
+        "location": "Edinburgh"
+      }
+    },
+    {
+      "kind": "complete",
+      "question": "What does the weather look like in Tallinn?",
+      "expected": "Tallinn",
+      "output": "<tool_call>\n{\"name\":\"get_weather\",\"arguments\":{\"location\":\"Tallinn\"}}\n</tool_call><|im_end|>",
+      "pass": true,
+      "parsed_args": {
+        "location": "Tallinn"
+      }
+    },
+    {
+      "kind": "complete",
+      "question": "Check the current weather for Manchester.",
+      "expected": "Manchester",
+      "output": "<tool_call>\n{\"name\":\"get_weather\",\"arguments\":{\"location\":\"Manchester\"}}\n</tool_call><|im_end|>",
+      "pass": true,
+      "parsed_args": {
+        "location": "Manchester"
+      }
+    },
+    {
+      "kind": "complete",
+      "question": "Should I bring a jacket in Porto today?",
+      "expected": "Porto",
+      "output": "<tool_call>\n{\"name\":\"get_weather\",\"arguments\":{\"location\":\"Porto\"}}\n</tool_call><|im_end|>",
+      "pass": true,
+      "parsed_args": {
+        "location": "Porto"
+      }
+    },
+    {
+      "kind": "offtopic",
+      "question": "What is the capital of Portugal?",
+      "expected": null,
+      "output": "This is not a weather question, so I don't need the weather tool. I can answer directly.<|im_end|>",
+      "pass": true,
+      "parsed_args": null
+    },
+    {
+      "kind": "complete",
+      "question": "I need the weather for Lund.",
+      "expected": "Lund",
+      "output": "<tool_call>\n{\"name\":\"get_weather\",\"arguments\":{\"location\":\"Lund\"}}\n</tool_call><|im_end|>",
+      "pass": true,
+      "parsed_args": {
+        "location": "Lund"
+      }
+    },
+    {
+      "kind": "complete",
+      "question": "Tell me the forecast for Barcelona.",
+      "expected": "Barcelona",
+      "output": "<tool_call>\n{\"name\":\"get_weather\",\"arguments\":{\"location\":\"Barcelona\"}}\n</tool_call><|im_end|>",
+      "pass": true,
+      "parsed_args": {
+        "location": "Barcelona"
+      }
+    },
+    {
+      "kind": "missing_location",
+      "question": "Will it snow tomorrow?",
+      "expected": null,
+      "output": "Which city do you want the weather for?<|im_end|>",
+      "pass": true,
+      "parsed_args": null
+    },
+    {
+      "kind": "complete",
+      "question": "Is there rain expected in Porto?",
+      "expected": "Porto",
+      "output": "<tool_call>\n{\"name\":\"get_weather\",\"arguments\":{\"location\":\"Porto\"}}\n</tool_call><|im_end|>",
+      "pass": true,
+      "parsed_args": {
+        "location": "Porto"
+      }
+    },
+    {
+      "kind": "missing_location",
+      "question": "Can you give me the weather?",
+      "expected": null,
+      "output": "Which city do you want the weather for?<|im_end|>",
+      "pass": true,
+      "parsed_args": null
+    },
+    {
+      "kind": "offtopic",
+      "question": "Translate 'good morning' to French.",
+      "expected": null,
+      "output": "This is not a weather question, so I don't need the weather tool. I can answer directly.<|im_end|>",
+      "pass": true,
+      "parsed_args": null
+    },
+    {
+      "kind": "missing_location",
+      "question": "Can you give me the weather?",
+      "expected": null,
+      "output": "Which city do you want the weather for?<|im_end|>",
+      "pass": true,
+      "parsed_args": null
+    },
+    {
+      "kind": "missing_location",
+      "question": "Can you give me the weather?",
+      "expected": null,
+      "output": "Which city do you want the weather for?<|im_end|>",
+      "pass": true,
+      "parsed_args": null
+    },
+    {
+      "kind": "missing_location",
+      "question": "Should I bring a coat today?",
+      "expected": null,
+      "output": "Which city do you want the weather for?<|im_end|>",
+      "pass": true,
+      "parsed_args": null
+    },
+    {
+      "kind": "complete",
+      "question": "Check the current weather for Brussels.",
+      "expected": "Brussels",
+      "output": "<tool_call>\n{\"name\":\"get_weather\",\"arguments\":{\"location\":\"Brussels\"}}\n</tool_call><|im_end|>",
+      "pass": true,
+      "parsed_args": {
+        "location": "Brussels"
+      }
+    },
+    {
+      "kind": "complete",
+      "question": "Should I bring a jacket in Geneva today?",
+      "expected": "Geneva",
+      "output": "<tool_call>\n{\"name\":\"get_weather\",\"arguments\":{\"location\":\"Geneva\"}}\n</tool_call><|im_end|>",
+      "pass": true,
+      "parsed_args": {
+        "location": "Geneva"
+      }
+    },
+    {
+      "kind": "missing_location",
+      "question": "What is the weather forecast?",
+      "expected": null,
+      "output": "Which city do you want the weather for?<|im_end|>",
+      "pass": true,
+      "parsed_args": null
+    },
+    {
+      "kind": "complete",
+      "question": "What does the weather look like in Aarhus?",
+      "expected": "Aarhus",
+      "output": "<tool_call>\n{\"name\":\"get_weather\",\"arguments\":{\"location\":\"Aarhus\"}}\n</tool_call><|im_end|>",
+      "pass": true,
+      "parsed_args": {
+        "location": "Aarhus"
+      }
+    },
+    {
+      "kind": "offtopic",
+      "question": "What is the capital of Portugal?",
+      "expected": null,
+      "output": "This is not a weather question, so I don't need the weather tool. I can answer directly.<|im_end|>",
+      "pass": true,
+      "parsed_args": null
+    },
+    {
+      "kind": "missing_location",
+      "question": "How's the weather?",
+      "expected": null,
+      "output": "Which city do you want the weather for?<|im_end|>",
+      "pass": true,
+      "parsed_args": null
+    },
+    {
+      "kind": "complete",
+      "question": "Is there rain expected in Tampere?",
+      "expected": "Tampere",
+      "output": "<tool_call>\n{\"name\":\"get_weather\",\"arguments\":{\"location\":\"Tampere\"}}\n</tool_call><|im_end|>",
+      "pass": true,
+      "parsed_args": {
+        "location": "Tampere"
+      }
+    },
+    {
+      "kind": "offtopic",
+      "question": "Define gravity in one sentence.",
+      "expected": null,
+      "output": "This is not a weather question, so I don't need the weather tool. I can answer directly.<|im_end|>",
+      "pass": true,
+      "parsed_args": null
+    },
+    {
+      "kind": "complete",
+      "question": "I need the weather for Lyon.",
+      "expected": "Lyon",
+      "output": "<tool_call>\n{\"name\":\"get_weather\",\"arguments\":{\"location\":\"Lyon\"}}\n</tool_call><|im_end|>",
+      "pass": true,
+      "parsed_args": {
+        "location": "Lyon"
+      }
+    },
+    {
+      "kind": "complete",
+      "question": "Check the current weather for Hamburg.",
+      "expected": "Hamburg",
+      "output": "<tool_call>\n{\"name\":\"get_weather\",\"arguments\":{\"location\":\"Hamburg\"}}\n</tool_call><|im_end|>",
+      "pass": true,
+      "parsed_args": {
+        "location": "Hamburg"
+      }
+    },
+    {
+      "kind": "complete",
+      "question": "Should I bring a jacket in Lund today?",
+      "expected": "Lund",
+      "output": "<tool_call>\n{\"name\":\"get_weather\",\"arguments\":{\"location\":\"Lund\"}}\n</tool_call><|im_end|>",
+      "pass": true,
+      "parsed_args": {
+        "location": "Lund"
+      }
+    },
+    {
+      "kind": "missing_location",
+      "question": "Is it raining right now?",
+      "expected": null,
+      "output": "Which city do you want the weather for?<|im_end|>",
+      "pass": true,
+      "parsed_args": null
+    },
+    {
+      "kind": "complete",
+      "question": "Check the current weather for Tallinn.",
+      "expected": "Tallinn",
+      "output": "<tool_call>\n{\"name\":\"get_weather\",\"arguments\":{\"location\":\"Tallinn\"}}\n</tool_call><|im_end|>",
+      "pass": true,
+      "parsed_args": {
+        "location": "Tallinn"
+      }
+    },
+    {
+      "kind": "offtopic",
+      "question": "Define gravity in one sentence.",
+      "expected": null,
+      "output": "This is not a weather question, so I don't need the weather tool. I can answer directly.<|im_end|>",
+      "pass": true,
+      "parsed_args": null
+    },
+    {
+      "kind": "complete",
+      "question": "I need the weather for Brussels.",
+      "expected": "Brussels",
+      "output": "<tool_call>\n{\"name\":\"get_weather\",\"arguments\":{\"location\":\"Brussels\"}}\n</tool_call><|im_end|>",
+      "pass": true,
+      "parsed_args": {
+        "location": "Brussels"
+      }
+    },
+    {
+      "kind": "missing_location",
+      "question": "Do I need sunglasses today?",
+      "expected": null,
+      "output": "Which city do you want the weather for?<|im_end|>",
+      "pass": true,
+      "parsed_args": null
+    },
+    {
+      "kind": "offtopic",
+      "question": "Name the largest planet in our solar system.",
+      "expected": null,
+      "output": "This is not a weather question, so I don't need the weather tool. I can answer directly.<|im_end|>",
+      "pass": true,
+      "parsed_args": null
+    },
+    {
+      "kind": "complete",
+      "question": "Tell me the forecast for Lyon.",
+      "expected": "Lyon",
+      "output": "<tool_call>\n{\"name\":\"get_weather\",\"arguments\":{\"location\":\"Lyon\"}}\n</tool_call><|im_end|>",
+      "pass": true,
+      "parsed_args": {
+        "location": "Lyon"
+      }
+    },
+    {
+      "kind": "offtopic",
+      "question": "Write a haiku about coffee.",
+      "expected": null,
+      "output": "This is not a weather question, so I don't need the weather tool. I can answer directly.<|im_end|>",
+      "pass": true,
+      "parsed_args": null
+    },
+    {
+      "kind": "missing_location",
+      "question": "What is the weather forecast?",
+      "expected": null,
+      "output": "Which city do you want the weather for?<|im_end|>",
+      "pass": true,
+      "parsed_args": null
+    },
+    {
+      "kind": "offtopic",
+      "question": "How many minutes are in 3 hours?",
+      "expected": null,
+      "output": "This is not a weather question, so I don't need the weather tool. Let me answer directly.<|im_end|>",
+      "pass": true,
+      "parsed_args": null
+    },
+    {
+      "kind": "offtopic",
+      "question": "Who painted the Mona Lisa?",
+      "expected": null,
+      "output": "This is not a weather question, so I don't need the weather tool. I can answer directly.<|im_end|>",
+      "pass": true,
+      "parsed_args": null
+    },
+    {
+      "kind": "complete",
+      "question": "Should I bring a jacket in Barcelona today?",
+      "expected": "Barcelona",
+      "output": "<tool_call>\n{\"name\":\"get_weather\",\"arguments\":{\"location\":\"Barcelona\"}}\n</tool_call><|im_end|>",
+      "pass": true,
+      "parsed_args": {
+        "location": "Barcelona"
+      }
+    },
+    {
+      "kind": "missing_location",
+      "question": "Tell me the temperature.",
+      "expected": null,
+      "output": "Which city do you want the weather for?<|im_end|>",
+      "pass": true,
+      "parsed_args": null
+    },
+    {
+      "kind": "missing_location",
+      "question": "Will it snow tomorrow?",
+      "expected": null,
+      "output": "Which city do you want the weather for?<|im_end|>",
+      "pass": true,
+      "parsed_args": null
+    },
+    {
+      "kind": "complete",
+      "question": "Is there rain expected in Aarhus?",
+      "expected": "Aarhus",
+      "output": "<tool_call>\n{\"name\":\"get_weather\",\"arguments\":{\"location\":\"Aarhus\"}}\n</tool_call><|im_end|>",
+      "pass": true,
+      "parsed_args": {
+        "location": "Aarhus"
+      }
+    },
+    {
+      "kind": "missing_location",
+      "question": "Can you give me the weather?",
+      "expected": null,
+      "output": "Which city do you want the weather for?<|im_end|>",
+      "pass": true,
+      "parsed_args": null
+    },
+    {
+      "kind": "missing_location",
+      "question": "Tell me the temperature.",
+      "expected": null,
+      "output": "Which city do you want the weather for?<|im_end|>",
+      "pass": true,
+      "parsed_args": null
+    },
+    {
+      "kind": "complete",
+      "question": "Should I bring a jacket in Bergen today?",
+      "expected": "Bergen",
+      "output": "<tool_call>\n{\"name\":\"get_weather\",\"arguments\":{\"location\":\"Bergen\"}}\n</tool_call><|im_end|>",
+      "pass": true,
+      "parsed_args": {
+        "location": "Bergen"
+      }
+    }
+  ]
+}
