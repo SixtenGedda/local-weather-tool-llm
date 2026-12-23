@@ -1,23 +1,6 @@
-# Large model binaries (do not push to GitHub)
+# Large model binaries / archives
 *.gguf
 *.tar.gz
-
-# Ignore all model artifacts by default (keep weather POC metadata only)
-models/*
-!models/weather-search-sft-v1/
-models/weather-search-sft-v1/*
-!models/weather-search-sft-v1/adapter_config.json
-!models/weather-search-sft-v1/adapter_model.safetensors
-!models/weather-search-sft-v1/chat_template.jinja
-!models/weather-search-sft-v1/Modelfile
-!models/weather-search-sft-v1/README.md
-!models/weather-search-sft-v1/tokenizer_config.json
-!models/weather-search-sft-v1/tokenizer.json
-!models/weather-search-sft-v1/weather-tool-cases.json
-!models/weather-search-sft-v1/weather-tool-details.json
-!models/weather-search-sft-v1/weather-tool-eval.json
-!models/weather-search-sft-v1/robust-eval.json
-!models/weather-search-sft-v1/robust-eval-v2.json
 
 # Python
 __pycache__/
@@ -28,3 +11,6 @@ venv/
 # OS/editor
 .DS_Store
 *.swp
+
+# Local handoff (keep out of repo)
+WEATHER_POC_HANDOFF.md
